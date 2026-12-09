@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>Buzzer — Ce spun Spiridușii</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#061a63">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{height:100%;overflow:hidden;color:#fff;font-family:'RC','Roboto Condensed','Arial Narrow',sans-serif;touch-action:manipulation;
+  background:radial-gradient(ellipse at 50% 45%,#0a2a8c 0%,#061a63 40%,#020823 100%)}
+body{--c:#ff3b47;--c2:#9e0d18;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+body.B{--c:#2fd36b;--c2:#0b7a34}
+.rings{position:fixed;inset:0;pointer-events:none;background:repeating-radial-gradient(ellipse at 50% 45%,transparent 0 46px,rgba(47,182,255,.16) 48px 51px,transparent 53px 70px)}
+.top{position:relative;padding:12px 16px;background:linear-gradient(180deg,var(--c),var(--c2));display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 20px rgba(0,0,0,.45)}
+.top .nm{font-weight:900;font-size:24px;text-transform:uppercase;letter-spacing:.5px}
+.sc{font-weight:900;font-size:38px;line-height:1;background:linear-gradient(180deg,#fff6a8,#ffd21f 45%,#f0a400);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 #6b3a00)}
+#conn{width:10px;height:10px;border-radius:50%;background:#e33;margin-left:10px}#conn.ok{background:#3d6}
+main{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;gap:20px;text-align:center}
+#status{font-weight:900;font-size:30px;line-height:1.1;min-height:66px;display:grid;place-items:center;padding:0 8px;text-transform:uppercase;text-shadow:0 3px 0 #061a52}
+#sub{font-weight:700;font-size:19px;color:#cfe5ff;min-height:24px;line-height:1.3}
+#buzz{width:min(74vw,50vh);height:min(74vw,50vh);border-radius:50%;outline:none;font-weight:900;font-size:min(14vw,9vh);letter-spacing:1px;color:#fff;font-family:inherit;
+  border:min(2.4vw,1.6vh) solid #eef8ff;
+  background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.6),transparent 28%),radial-gradient(circle,var(--c) 50%,var(--c2));
+  box-shadow:0 12px 0 #0b2a7c,0 0 0 min(2.4vw,1.6vh) #2a7ff0,0 20px 50px rgba(0,0,0,.6);text-shadow:0 3px 0 rgba(0,0,0,.35);transition:transform .08s,box-shadow .08s,filter .3s}
+#buzz:active{transform:translateY(8px);box-shadow:0 4px 0 #0b2a7c,0 0 0 min(2.4vw,1.6vh) #2a7ff0}
+#buzz.off{filter:grayscale(1) brightness(.45);pointer-events:none}
+#buzz.armed{animation:arm .6s infinite alternate}
+#buzz.won{pointer-events:none;color:#0a1440;text-shadow:none;background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.7),transparent 28%),radial-gradient(circle,#ffd21f 50%,#f08a00);box-shadow:0 12px 0 #0b2a7c,0 0 0 min(2.4vw,1.6vh) #2a7ff0,0 0 80px rgba(255,210,31,.85)}
+@keyframes arm{to{transform:scale(1.05);box-shadow:0 12px 0 #0b2a7c,0 0 0 min(2.4vw,1.6vh) #2a7ff0,0 0 80px var(--c)}}
+#lives{display:flex;gap:14px;height:72px;align-items:center}
+#lives .l{width:66px;height:66px;border-radius:14px;display:grid;place-items:center;font-weight:900;font-size:46px;border:4px solid #eef8ff;transition:all .3s;
+  background:linear-gradient(180deg,#8fe0ff,#2ea4f2);color:transparent}
+#lives .l.lost{background:linear-gradient(180deg,#ff4b4b,#9c0008);border-color:#ff9a9a;color:#fff}
+#lives .l.lost::before{content:'✕'}
+#lives .l.just{animation:lose .6s}
+@keyframes lose{0%{transform:scale(1.5)}100%{transform:scale(1)}}
+.foot{position:relative;display:flex;justify-content:space-between;padding:12px 16px;background:rgba(2,8,35,.7);font-weight:800;font-size:17px}
+.foot b{font-size:24px;margin-left:6px;color:#ffd21f}
+#flash{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity .25s}
+#flash.red{background:rgba(255,0,0,.45);opacity:1}#flash.gold{background:rgba(255,210,31,.45);opacity:1}
+#join{display:none;flex-direction:column;gap:14px;width:100%;max-width:360px}
+#join h1{font-weight:900;font-size:34px;line-height:1;background:linear-gradient(180deg,#fff7b0,#ffd21f 40%,#ff8a00);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #7a1000)}
+#join input{padding:18px;border-radius:16px;border:4px solid #eef8ff;background:#0b2a7c;color:#fff;font:900 40px 'RC';text-align:center;letter-spacing:10px;text-transform:uppercase}
+#join button{padding:20px;border-radius:16px;border:4px solid #eef8ff;font:900 24px 'RC';color:#fff;text-transform:uppercase}
+</style>
+</head>
+<body>
+<div class="rings"></div>
+<div class="top"><span class="nm" id="nm">Ce spun Spiridușii</span><span style="display:flex;align-items:center"><span class="sc" id="sc"></span><span id="conn"></span></span></div>
+<main>
+  <div id="join">
+    <h1>CE SPUN<br>SPIRIDUȘII</h1>
+    <div style="font-weight:800;font-size:20px;color:#cfe5ff">Codul jocului de pe TV:</div>
+    <input id="jc" maxlength="4" autocomplete="off" autocapitalize="characters" placeholder="ABCD">
+    <button style="background:linear-gradient(180deg,#ff6670,#c4101c)" data-t="A">Intră la Echipa Roșie</button>
+    <button style="background:linear-gradient(180deg,#4ff08d,#0e8a3c)" data-t="B">Intră la Echipa Verde</button>
+  </div>
+  <div id="status">Se conectează…</div>
+  <button id="buzz" class="off">BUZZ</button>
+  <div id="lives"></div>
+  <div id="sub"></div>
+</main>
+<div class="foot" id="foot"><span id="fA"></span><span id="fB"></span></div>
+<div id="flash"></div>
+<script src="config.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/net.js"></script>
+<script src="js/client.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const C = (FEUD.qs.get('c') || '').toUpperCase(), T = FEUD.qs.get('t');
+if (!C || (T !== 'A' && T !== 'B')) {
+  $('#join').style.display='flex'; ['#status','#buzz','#lives','#sub','#foot'].forEach(s=>$(s).style.display='none');
+  if (C) $('#jc').value = C;
+  $('#join').onclick = e => { const b = e.target.closest('button'); if (!b) return; const c = $('#jc').value.trim().toUpperCase(); if (c.length !== 4) { $('#jc').focus(); return; } location.href = `team.html?c=${c}&t=${b.dataset.t}`; };
+} else {
+  document.body.classList.add(T);
+  const O = FEUD.OTHER[T];
+  let prevStrikes = 0;
+  const cl = FeudClient({ channel: FeudNet.pubName(C), role: 'team', t: T, onState });
+  const buzzBtn = $('#buzz');
+  const press = e => { e.preventDefault(); if (buzzBtn.classList.contains('off') || buzzBtn.classList.contains('won')) return; cl.send('buzz', {}); FEUD.vibrate(60); buzzBtn.classList.add('off'); };
+  buzzBtn.addEventListener('touchstart', press, { passive: false });
+  buzzBtn.addEventListener('mousedown', press);
+  function flash(c){ const f=$('#flash'); f.className=c; setTimeout(()=>f.className='',350); }
+
+  function onState(st, ev){
+    const me = st.teams[T], them = st.teams[O];
+    document.title = me.name + ' — Buzzer';
+    $('#nm').textContent = me.name; $('#sc').textContent = me.score;
+    $('#fA').innerHTML = `${FEUD.esc(st.teams.A.name)}<b>${st.teams.A.score}</b>`;
+    $('#fB').innerHTML = `${FEUD.esc(st.teams.B.name)}<b>${st.teams.B.score}</b>`;
+    let status = '', sub = '', btn = 'off', label = 'BUZZ', lives = 0, lost = 0;
+    const ph = st.phase;
+    if (ph==='lobby') { status = 'Ești conectat!'; sub = 'Așteptăm moderatorul să pornească jocul.'; }
+    else if (ph==='intro') { status = `Runda ${st.roundIdx+1} din ${st.totalRounds}`; sub = (st.multiplier>1 ? FEUD.multLabel(st.multiplier)+' · ' : '') + 'Pregătiți-vă degetul pe buzzer!'; }
+    else if (ph==='faceoff') {
+      if (st.buzz.open) { status = 'Apasă când știi!'; btn = 'armed'; sub = 'Primul care apasă răspunde.'; }
+      else if (st.buzz.winner===T) { status = 'Ați fost primii!'; btn='won'; label='PRIMII!'; sub = st.faceoff.turn===T ? 'Spuneți răspunsul moderatorului.' : 'Acum răspunde cealaltă echipă.'; }
+      else if (st.buzz.winner===O) { status = `${them.name} au fost mai rapizi`; sub = st.faceoff.turn===T ? 'E rândul vostru! Spuneți un răspuns mai bun.' : 'Ascultați răspunsul lor…'; }
+      else { status = 'Face-off'; sub = 'Ascultați moderatorul.'; }
+    }
+    else if (ph==='choice') {
+      if (st.faceoffWinner===T) { status = 'Ați câștigat face-off-ul!'; sub = 'Spuneți-i moderatorului: JUCĂM sau PASĂM?'; label='?'; btn='won'; }
+      else { status = `${them.name} decid dacă joacă`; sub = 'Așteptați decizia lor…'; }
+    }
+    else if (ph==='play') {
+      if (st.control===T) { status = 'Voi jucați!'; sub = 'Dați răspunsuri pe rând. 3 greșeli și adversarii pot fura.'; lives = 3; lost = st.strikes; }
+      else { status = `Joacă ${them.name}`; sub = 'Pregătiți în liniște un răspuns pentru furt!'; lives = 3; lost = 0; }
+    }
+    else if (ph==='steal') {
+      if (st.steal.team===T) { status = 'Furt! O singură șansă'; sub = 'Sfătuiți-vă și dați UN singur răspuns.'; lives = 1; lost = 0; }
+      else { status = `${them.name} încearcă să fure…`; sub = 'Țineți pumnii!'; lives = 3; lost = 3; }
+    }
+    else if (ph==='roundEnd') {
+      if (st.roundWinner===T) { status = `+${st.award} puncte!`; sub = 'Runda e a voastră.'; }
+      else { status = `Runda e a echipei ${st.teams[st.roundWinner]?.name || ''}`; sub = 'Recuperați în runda următoare!'; }
+    }
+    else if (ph==='gameOver') {
+      const w = me.score===them.score ? null : (me.score>them.score ? T : O);
+      status = w===T ? 'Ați câștigat! 🏆' : w ? 'Ați pierdut… de data asta' : 'Egalitate!';
+      sub = `${me.score} — ${them.score}`;
+    }
+    $('#status').textContent = status; $('#sub').textContent = sub;
+    buzzBtn.className = btn; buzzBtn.textContent = label;
+    const L = $('#lives');
+    if (lives) { L.style.visibility='visible'; L.innerHTML = Array.from({length:lives},(_,i)=>`<div class="l ${i<lost?'lost':''} ${i===lost-1 && lost>prevStrikes?'just':''}"></div>`).join(''); }
+    else { L.style.visibility='hidden'; L.innerHTML=''; }
+    if (ev && ev.type==='strike' && ev.team===T) { FEUD.vibrate([200,80,200]); flash('red'); }
+    if (ev && ev.type==='buzz' && ev.team===T) { FEUD.vibrate([80,40,160]); flash('gold'); }
+    if (ev && ev.type==='buzzOpen') FEUD.vibrate(40);
+    const aw = ev && (ev.type==='award' ? ev : ev.then && ev.then.type==='award' ? ev.then : null);
+    if (aw && aw.team===T) { FEUD.vibrate([60,40,60,40,200]); flash('gold'); }
+    prevStrikes = (ph==='play' && st.control===T) ? st.strikes : 0;
+  }
+}
+</script>
+</body>
+</html>

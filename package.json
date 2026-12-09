@@ -1,0 +1,14 @@
+{
+  "name": "ce-spun-spiridusii",
+  "version": "1.0.0",
+  "description": "Ce spun Spiridușii — joc tip Ce spun românii (TV + buzzere + moderator)",
+  "scripts": {
+    "import": "node tools/import-excel.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "read-excel-file": "^9.3.25"
+  }
+}

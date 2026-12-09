@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>Moderator — Ce spun Spiridușii</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#061a63">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{background:#04103f;color:#fff;font-family:'Rubik',system-ui,sans-serif}
+body{padding:0 0 calc(110px + env(safe-area-inset-bottom));--A:#e0323c;--B:#1fa35b;--gold:#f5cf5f}
+header{position:sticky;top:0;z-index:5;background:linear-gradient(180deg,#1d5fd6,#123fa8);padding:10px 14px calc(10px);padding-top:calc(10px + env(safe-area-inset-top));border-bottom:3px solid #8fd3ff}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ph{font-weight:800;font-size:15px;color:var(--gold);letter-spacing:1px;text-transform:uppercase}
+.rd{font-weight:700;font-size:14px;color:#9fb3d1}
+.scores{display:flex;gap:8px;margin-top:8px}
+.sc{flex:1;border-radius:10px;padding:6px 10px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:14px;border:2px solid transparent;background:#0b2a7c}
+.sc b{font:24px 'Anton'}
+.sc.A{border-left:6px solid var(--A)}.sc.B{border-left:6px solid var(--B)}
+.sc.on.A{border-color:var(--A);background:#3a1418}.sc.on.B{border-color:var(--B);background:#0f3320}
+#conn{width:10px;height:10px;border-radius:50%;background:#e33;display:inline-block;margin-left:6px}#conn.ok{background:#3d6}
+section{padding:12px 14px}
+#info{margin:12px 14px 0;padding:12px 14px;border-radius:12px;background:#0b2a7c;font-weight:700;font-size:17px;line-height:1.35}
+#info.A{background:#3a1418;border-left:6px solid var(--A)}#info.B{background:#0f3320;border-left:6px solid var(--B)}
+#info small{display:block;font-weight:500;font-size:14px;color:#cfe0ff;margin-top:4px}
+#q{font-weight:800;font-size:19px;line-height:1.3;margin:4px 0 10px}
+.bank{font-size:14px;color:#9fb3d1;font-weight:700;margin-bottom:8px}.bank b{color:var(--gold);font:20px 'Anton';margin-left:4px}
+.ans{display:flex;align-items:center;gap:10px;width:100%;padding:12px;border-radius:12px;margin-bottom:8px;border:3px solid #eef8ff;background:linear-gradient(180deg,#2c6be0,#0f348e);color:#fff;font:700 18px 'Rubik';text-align:left}
+.ans .n{width:34px;height:30px;border-radius:8px;background:linear-gradient(180deg,#ffe066,#ff9500);color:#0a0f1c;display:grid;place-items:center;font-weight:900;font-size:16px;flex:none}
+.ans .t{flex:1}.ans .p{font:22px 'Anton';color:var(--gold)}
+.ans:active{transform:scale(.98)}
+.ans.done{opacity:.4;border-style:dashed}
+.ans.done.byA{opacity:.55;border-color:var(--A)}.ans.done.byB{opacity:.55;border-color:var(--B)}
+.ans:disabled{cursor:default}
+.ans.lock{opacity:.75}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.btn{padding:16px 10px;border-radius:14px;border:none;font:800 17px 'Rubik';color:#fff;background:#2a3a63}
+.btn:active{filter:brightness(1.3)}
+.btn.full{grid-column:1/-1}
+.btn.go{background:linear-gradient(180deg,#f5cf5f,#c4921f);color:#0a0f1c;font-size:19px}
+.btn.A{background:var(--A)}.btn.B{background:var(--B)}
+.btn.ghost{background:transparent;border:2px solid #2a3a63;color:#cfe0ff;font-size:15px;padding:12px}
+.btn:disabled{opacity:.35}
+#dock{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:#030c38;border-top:3px solid #8fd3ff}
+#xbtn{flex:1;height:76px;border-radius:18px;border:none;font:900 34px 'Rubik';color:#fff;background:linear-gradient(180deg,#ff3b3b,#b30d0d);box-shadow:0 6px 0 #6a0606}
+#xbtn:active{transform:translateY(4px);box-shadow:0 2px 0 #6a0606}
+#xbtn:disabled{filter:grayscale(1) brightness(.5)}
+#undo{width:84px;height:76px;border-radius:18px;border:2px solid #2a3a63;background:#16213b;color:#fff;font:800 14px 'Rubik'}
+#undo:disabled{opacity:.3}
+details{margin:14px;border-radius:12px;background:#121b31;padding:10px 12px}
+summary{font-weight:700;color:#9fb3d1;font-size:15px}
+.adj{display:flex;align-items:center;gap:8px;margin-top:10px}
+.adj span{flex:1;font-weight:700}
+.adj button{width:52px;height:40px;border-radius:10px;border:none;background:#2a3a63;color:#fff;font:800 15px 'Rubik'}
+input{width:100%;padding:14px;border-radius:12px;border:2px solid #2a3a63;background:#16213b;color:#fff;font:700 18px 'Rubik';margin-bottom:10px}
+label{display:block;font-weight:700;font-size:14px;color:#9fb3d1;margin:6px 0}
+.muted{color:#9fb3d1;font-size:14px;line-height:1.4}
+#toast{position:fixed;left:50%;bottom:120px;transform:translateX(-50%);background:#f5cf5f;color:#0a0f1c;font-weight:800;padding:10px 18px;border-radius:20px;opacity:0;transition:opacity .2s;z-index:9;pointer-events:none}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div class="row"><span class="ph" id="ph">—</span><span class="rd" id="rd"></span><span id="conn"></span></div>
+  <div class="scores"><div class="sc A" id="sA"></div><div class="sc B" id="sB"></div></div>
+</header>
+<div id="info"></div>
+<section id="main"></section>
+<details id="tools"><summary>⚙️ Scor manual · nume echipe</summary><div id="toolsBody"></div></details>
+<div id="dock"><button id="undo">↶<br>Undo</button><button id="xbtn">✕ GREȘIT</button></div>
+<div id="toast"></div>
+<script src="config.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/net.js"></script>
+<script src="js/client.js"></script>
+<script>
+const $ = s => document.querySelector(s), esc = FEUD.esc;
+const C = (FEUD.qs.get('c')||'').toUpperCase(), K = FEUD.qs.get('k')||'';
+if (!C || !K) document.body.innerHTML = '<div style="padding:30px;font:700 20px Rubik">Scanează QR-ul „Moderator” de pe ecranul TV.</div>';
+const cl = FeudClient({ channel: FeudNet.hostName(C, K), role: 'host', onState: render, onNope: () => toast('Acțiune indisponibilă acum') });
+const act = (name, args) => { cl.send('action', { name, args }); navigator.vibrate?.(25); };
+function toast(m){ const t=$('#toast'); t.textContent=m; t.classList.add('on'); setTimeout(()=>t.classList.remove('on'),1400); }
+$('#xbtn').onclick = () => act('strike');
+$('#undo').onclick = () => act('undo');
+
+const PH = { lobby:'Lobby', intro:'Pregătire rundă', faceoff:'Face-off', choice:'Joacă / Pasează', play:'Joc', steal:'Furt', roundEnd:'Final de rundă', gameOver:'Final de joc' };
+let S;
+
+function render(st){
+  S = st;
+  const T = st.teams, nm = t => esc(T[t].name);
+  $('#ph').textContent = PH[st.phase];
+  $('#rd').textContent = st.roundIdx>=0 && st.phase!=='lobby' ? `Runda ${st.roundIdx+1}/${st.totalRounds}${st.multiplier>1?' · ×'+st.multiplier:''}` : '';
+  for (const t of ['A','B']) {
+    const el = $('#s'+t);
+    el.innerHTML = `<span>${nm(t)}</span><b>${T[t].score}</b>`;
+    el.classList.toggle('on', st.control===t && ['play','steal'].includes(st.phase) || st.faceoff?.turn===t && st.phase==='faceoff');
+  }
+  $('#undo').disabled = !st.canUndo;
+
+  // Info / ce urmează
+  let info = '', cls = '', sub = '';
+  const ph = st.phase, f = st.faceoff;
+  if (ph==='lobby') { info = 'Setează numele echipelor și pornește jocul.'; sub = `Telefoane conectate: ${nm('A')} ${st.presence.A||0} · ${nm('B')} ${st.presence.B||0}`; }
+  if (ph==='intro') { info = 'Citește întrebarea, apoi deschide buzzerele.'; sub = 'Pe TV întrebarea apare când deschizi buzzerele. Poți schimba întrebarea dacă nu-ți place.'; }
+  if (ph==='faceoff') {
+    if (st.buzz.open) { info = '🔔 Buzzerele sunt deschise…'; sub = 'Dacă cineva a strigat fără telefon, folosește „Buzz manual”.'; }
+    else if (f.turn) { info = `Răspunde: ${nm(f.turn)}`; cls = f.turn; sub = f.turn===f.first ? 'Apasă răspunsul spus sau ✕ dacă nu e pe listă. Răspunsul nr. 1 câștigă direct.' : 'A doua echipă: un răspuns mai bun câștigă controlul.'; }
+    else { info = 'Niciun răspuns nu a fost pe listă.'; sub = 'Redeschide buzzerele pentru un nou face-off (punctele dezvăluite rămân în bancă).'; }
+  }
+  if (ph==='choice') { info = `${nm(st.faceoffWinner)} au câștigat face-off-ul`; cls = st.faceoffWinner; sub = 'Întreabă-i: joacă sau pasează?'; }
+  if (ph==='play') { info = `Joacă ${nm(st.control)} · ✕ ${st.strikes}/3`; cls = st.control; sub = 'Apasă răspunsurile corecte. La al 3-lea ✕ începe furtul.'; }
+  if (ph==='steal') { info = `FURT: ${nm(st.steal.team)} – un singur răspuns`; cls = st.steal.team; sub = 'Răspuns pe listă = furt reușit (apasă-l). Nu e pe listă = ✕ și punctele merg la '+nm(st.control)+'.'; }
+  if (ph==='roundEnd') { info = `Runda câștigată de ${nm(st.roundWinner)} (+${st.award})`; cls = st.roundWinner; sub = 'Poți dezvălui restul răspunsurilor (fără puncte), apoi treci mai departe.'; }
+  if (ph==='gameOver') { const w = T.A.score===T.B.score?null:(T.A.score>T.B.score?'A':'B'); info = w ? `🏆 Câștigă ${nm(w)}!` : 'Egalitate!'; cls = w||''; }
+  $('#info').className = cls; $('#info').innerHTML = info + (sub ? `<small>${sub}</small>` : '');
+
+  // X activ?
+  const xOK = (ph==='faceoff' && f.turn && f[f.turn]===null) || ph==='play' || ph==='steal';
+  $('#xbtn').disabled = !xOK;
+  $('#xbtn').textContent = ph==='steal' ? '✕ FURT RATAT' : '✕ GREȘIT';
+
+  const M = $('#main');
+  if (ph==='lobby' && document.activeElement && document.activeElement.tagName==='INPUT' && $('#nA')) { /* nu strica ce scrie moderatorul */ }
+  else if (ph==='lobby') {
+    M.innerHTML = `
+      <label>Echipa roșie</label><input id="nA" value="${nm('A')}" maxlength="24">
+      <label>Echipa verde</label><input id="nB" value="${nm('B')}" maxlength="24">
+      <div class="btns"><button class="btn go full" id="start">▶ Începe jocul (${st.totalRounds} runde)</button></div>
+      <p class="muted" style="margin-top:14px">Întrebări nefolosite: ${st.unusedCount} din ${st.totalQuestions}. Întrebările jucate nu se repetă până nu se termină baza.</p>
+      <div class="btns"><button class="btn ghost full" id="resetUsed">Resetează istoricul întrebărilor</button></div>`;
+    const save = t => act('setTeamName', { team:t, name: $('#n'+t).value.trim() });
+    $('#nA').onchange = () => save('A'); $('#nB').onchange = () => save('B');
+    $('#start').onclick = () => { save('A'); save('B'); setTimeout(()=>act('startGame'), 120); };
+    $('#resetUsed').onclick = () => { if (confirm('Toate cele '+st.totalQuestions+' întrebări vor fi din nou disponibile. Continui?')) act('resetUsed'); };
+  } else {
+    M.innerHTML = `<div id="q">${esc(st.question?.text)}</div><div class="bank">Bancă rundă:<b>${st.bank}</b>${st.multiplier>1?` <span style="color:#f5cf5f">(×${st.multiplier})</span>`:''}</div><div id="answers"></div><div class="btns" id="ctl"></div>`;
+    const canReveal = (ph==='faceoff' && f.turn) || ph==='play' || ph==='steal' || ph==='roundEnd' || ph==='gameOver';
+    $('#answers').innerHTML = (st.question?.answers || []).map((a,i) => {
+      const r = st.revealed[i];
+      return `<button class="ans ${r?'done':''} ${r==='A'?'byA':r==='B'?'byB':''} ${!canReveal&&!r?'lock':''}" data-i="${i}" ${r||!canReveal?'disabled':''}>
+        <span class="n">${i+1}</span><span class="t">${esc(a.text)}</span><span class="p">${a.points*st.multiplier}</span></button>`;
+    }).join('');
+    $('#answers').onclick = e => { const b = e.target.closest('.ans'); if (b && !b.disabled) act('reveal', { idx: +b.dataset.i }); };
+
+    const C = $('#ctl'); let h = '';
+    if (ph==='intro') h = `<button class="btn go full" data-a="openBuzzers">🔔 Deschide buzzerele</button><button class="btn ghost full" data-a="swapQuestion">🔄 Schimbă întrebarea</button>`;
+    if (ph==='faceoff') {
+      if (st.buzz.open) h = `<button class="btn A" data-a="manualBuzz" data-t="A">Buzz manual<br>${nm('A')}</button><button class="btn B" data-a="manualBuzz" data-t="B">Buzz manual<br>${nm('B')}</button>`;
+      else h = `<button class="btn ${f.turn?'ghost':'go'} full" data-a="openBuzzers">🔔 Redeschide buzzerele</button>`;
+      h += `<button class="btn ghost" data-a="giveControl" data-t="A">Control → ${nm('A')}</button><button class="btn ghost" data-a="giveControl" data-t="B">Control → ${nm('B')}</button>`;
+    }
+    if (ph==='choice') h = `<button class="btn go" data-a="choose" data-play="1">▶ JOACĂ</button><button class="btn ${FEUD.OTHER[st.faceoffWinner]}" data-a="choose" data-play="0">⇄ PASEAZĂ</button>`;
+    if (ph==='roundEnd') h = `<button class="btn ghost full" data-a="revealAll" ${st.revealed.every(Boolean)?'disabled':''}>Dezvăluie toate răspunsurile rămase</button>
+      <button class="btn go full" data-a="nextRound">${st.roundIdx+1 >= st.totalRounds ? '🏆 Vezi câștigătorul' : '▶ Runda ' + (st.roundIdx+2) + (st.roundMults[st.roundIdx+1]>1?' (×'+st.roundMults[st.roundIdx+1]+')':'')}</button>`;
+    if (ph==='gameOver') h = `<button class="btn ghost full" data-a="revealAll" ${st.revealed.every(Boolean)?'disabled':''}>Dezvăluie răspunsurile rămase</button><button class="btn go full" data-a="newGame" data-confirm="1">🎄 Joc nou</button>`;
+    C.innerHTML = h;
+    C.onclick = e => {
+      const b = e.target.closest('[data-a]'); if (!b) return;
+      if (b.dataset.confirm && !confirm('Pornești un joc nou? Scorurile se resetează.')) return;
+      act(b.dataset.a, { team: b.dataset.t, play: b.dataset.play === '1' });
+    };
+  }
+
+  // Unelte
+  $('#toolsBody').innerHTML = ['A','B'].map(t => `<div class="adj"><span>${nm(t)}: ${T[t].score}</span>
+    <button data-t="${t}" data-d="-10">−10</button><button data-t="${t}" data-d="-1">−1</button><button data-t="${t}" data-d="1">+1</button><button data-t="${t}" data-d="10">+10</button></div>`).join('')
+    + (ph!=='lobby' ? `<div class="btns" style="margin-top:12px"><button class="btn ghost full" id="ng">Abandonează jocul și revino în lobby</button></div>` : '');
+  $('#toolsBody').onclick = e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.id==='ng') { if (confirm('Revii în lobby? Jocul curent se pierde.')) act('newGame'); return; }
+    act('adjustScore', { team: b.dataset.t, delta: +b.dataset.d });
+  };
+}
+</script>
+</body>
+</html>

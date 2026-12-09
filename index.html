@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>Ce spun Spiridușii</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#061a63">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%;color:#fff;font-family:'RC','Roboto Condensed','Arial Narrow',sans-serif;background:radial-gradient(ellipse at 50% 40%,#0a2a8c 0%,#061a63 40%,#020823 100%)}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:30px 20px;
+  background-image:repeating-radial-gradient(ellipse at 50% 40%,transparent 0 46px,rgba(47,182,255,.16) 48px 51px,transparent 53px 70px)}
+.logo{text-align:center;padding:16px 40px 20px;border-radius:999px;background:linear-gradient(180deg,#3fb0ff,#1456c8);box-shadow:0 0 0 6px #e9f6ff,0 0 0 12px #2a7ff0,0 0 50px rgba(60,170,255,.7)}
+.logo span{display:block;font-weight:900;line-height:.92;text-transform:uppercase;background:linear-gradient(180deg,#fff7b0,#ffd21f 40%,#ff8a00);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #7a1000)}
+.logo .a{font-size:40px}.logo .b{font-size:60px}
+a.btn,button{display:block;width:100%;max-width:380px;padding:20px;border-radius:18px;border:4px solid #eef8ff;font:900 24px 'RC';color:#fff;text-transform:uppercase;text-align:center;text-decoration:none;cursor:pointer;
+  background:linear-gradient(180deg,#2c6be0,#0f348e);box-shadow:0 6px 0 #061a52}
+.card{width:100%;max-width:380px;display:flex;flex-direction:column;gap:12px;text-align:center}
+.card p{font-weight:700;color:#cfe5ff;font-size:18px}
+input{padding:16px;border-radius:16px;border:4px solid #eef8ff;background:#0b2a7c;color:#fff;font:900 40px 'RC';text-align:center;letter-spacing:10px;text-transform:uppercase;width:100%}
+.red{background:linear-gradient(180deg,#ff6670,#c4101c)!important}.green{background:linear-gradient(180deg,#4ff08d,#0e8a3c)!important}
+.or{color:#8fb7ff;font-weight:800;letter-spacing:3px}
+</style>
+</head>
+<body>
+  <div class="logo"><span class="a">Ce spun</span><span class="b">Spiridușii</span></div>
+  <div class="card">
+    <p>Pe laptopul conectat la TV:</p>
+    <a class="btn" href="tv.html">📺 Deschide ecranul TV</a>
+  </div>
+  <div class="or">SAU</div>
+  <div class="card">
+    <p>Pe telefon, intră cu codul de pe TV:</p>
+    <input id="c" maxlength="4" autocomplete="off" autocapitalize="characters" placeholder="ABCD">
+    <button class="red" data-t="A">Echipa Roșie</button>
+    <button class="green" data-t="B">Echipa Verde</button>
+  </div>
+<script>
+document.querySelectorAll('button[data-t]').forEach(b => b.onclick = () => {
+  const c = document.getElementById('c').value.trim().toUpperCase();
+  if (c.length !== 4) return document.getElementById('c').focus();
+  location.href = `team.html?c=${c}&t=${b.dataset.t}`;
+});
+</script>
+</body>
+</html>

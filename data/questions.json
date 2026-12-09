@@ -1,0 +1,5688 @@
+[
+ {
+  "id": 1,
+  "question": "În afară de fotbal, la ce alt sport sunt suporterii gălăgioși?",
+  "answers": [
+   {
+    "text": "Handbal",
+    "points": 25
+   },
+   {
+    "text": "Rugby",
+    "points": 24
+   },
+   {
+    "text": "Baschet",
+    "points": 20
+   },
+   {
+    "text": "Volei",
+    "points": 12
+   },
+   {
+    "text": "Tenis",
+    "points": 8
+   },
+   {
+    "text": "Box",
+    "points": 6
+   },
+   {
+    "text": "Hochei",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "question": "Ce ia un copil cu el când merge la plajă?",
+  "answers": [
+   {
+    "text": "Colac",
+    "points": 28
+   },
+   {
+    "text": "Minge",
+    "points": 25
+   },
+   {
+    "text": "Găletușă",
+    "points": 20
+   },
+   {
+    "text": "Lopățică",
+    "points": 12
+   },
+   {
+    "text": "Ochelari de soare",
+    "points": 4
+   },
+   {
+    "text": "Slip",
+    "points": 3
+   },
+   {
+    "text": "Greblă",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "question": "Ce poți cumpăra de la poarta oamenilor când treci cu mașina printr-un sat?",
+  "answers": [
+   {
+    "text": "Roșii",
+    "points": 32
+   },
+   {
+    "text": "Cartofi",
+    "points": 19
+   },
+   {
+    "text": "Mere",
+    "points": 15
+   },
+   {
+    "text": "Ouă",
+    "points": 10
+   },
+   {
+    "text": "Varză",
+    "points": 8
+   },
+   {
+    "text": "Pepeni",
+    "points": 8
+   },
+   {
+    "text": "Ceapă",
+    "points": 4
+   },
+   {
+    "text": "Lapte",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "question": "Ce oferă un hotel la micul dejun?",
+  "answers": [
+   {
+    "text": "Ceai",
+    "points": 28
+   },
+   {
+    "text": "Omletă",
+    "points": 23
+   },
+   {
+    "text": "Cafea",
+    "points": 20
+   },
+   {
+    "text": "Salam",
+    "points": 7
+   },
+   {
+    "text": "Unt",
+    "points": 6
+   },
+   {
+    "text": "Ou ochi",
+    "points": 5
+   },
+   {
+    "text": "Cașcaval",
+    "points": 5
+   },
+   {
+    "text": "Ou fiert",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "question": "Ce obiecte din casă stau direct pe podea?",
+  "answers": [
+   {
+    "text": "Covor",
+    "points": 35
+   },
+   {
+    "text": "Scaun",
+    "points": 13
+   },
+   {
+    "text": "Pat",
+    "points": 12
+   },
+   {
+    "text": "Dulap",
+    "points": 11
+   },
+   {
+    "text": "Masă",
+    "points": 10
+   },
+   {
+    "text": "Canapea",
+    "points": 8
+   },
+   {
+    "text": "Frigider",
+    "points": 7
+   },
+   {
+    "text": "Ghiveci",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "question": "Ce altceva mai pui pe masă când ai musafiri, în afară de mâncare?",
+  "answers": [
+   {
+    "text": "Lumânări",
+    "points": 23
+   },
+   {
+    "text": "Băutură",
+    "points": 21
+   },
+   {
+    "text": "Tacâmuri",
+    "points": 14
+   },
+   {
+    "text": "Șervețele",
+    "points": 11
+   },
+   {
+    "text": "Flori",
+    "points": 8
+   },
+   {
+    "text": "Pahare",
+    "points": 6
+   },
+   {
+    "text": "Farfurii",
+    "points": 5
+   },
+   {
+    "text": "Fața de masă",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "question": "Cărei vietăți îi place să mănânce fructe?",
+  "answers": [
+   {
+    "text": "Maimuță",
+    "points": 45
+   },
+   {
+    "text": "Porc",
+    "points": 16
+   },
+   {
+    "text": "Urs",
+    "points": 12
+   },
+   {
+    "text": "Veveriță",
+    "points": 11
+   },
+   {
+    "text": "Iepure",
+    "points": 5
+   },
+   {
+    "text": "Vacă",
+    "points": 4
+   },
+   {
+    "text": "Cal",
+    "points": 3
+   },
+   {
+    "text": "Papagal",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "question": "Ce nu poți cumpăra cu bani?",
+  "answers": [
+   {
+    "text": "Sănătate",
+    "points": 30
+   },
+   {
+    "text": "Fericire",
+    "points": 25
+   },
+   {
+    "text": "Iubire",
+    "points": 23
+   },
+   {
+    "text": "Viață",
+    "points": 6
+   },
+   {
+    "text": "Prietenie",
+    "points": 5
+   },
+   {
+    "text": "Respect",
+    "points": 4
+   },
+   {
+    "text": "Noroc",
+    "points": 3
+   },
+   {
+    "text": "Onoare",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "question": "În ce pui laptele la micul dejun?",
+  "answers": [
+   {
+    "text": "Cană",
+    "points": 37
+   },
+   {
+    "text": "Cafea",
+    "points": 36
+   },
+   {
+    "text": "Pahar",
+    "points": 9
+   },
+   {
+    "text": "Castron",
+    "points": 7
+   },
+   {
+    "text": "Ceai",
+    "points": 4
+   },
+   {
+    "text": "Cereale",
+    "points": 3
+   },
+   {
+    "text": "Ibric",
+    "points": 2
+   },
+   {
+    "text": "Omletă",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "question": "În ce mai poți tăvăli un desert, în afară de zahăr pudră?",
+  "answers": [
+   {
+    "text": "Fulgi de cocos",
+    "points": 34
+   },
+   {
+    "text": "Cacao",
+    "points": 16
+   },
+   {
+    "text": "Pesmet",
+    "points": 14
+   },
+   {
+    "text": "Nucă",
+    "points": 12
+   },
+   {
+    "text": "Miere",
+    "points": 11
+   },
+   {
+    "text": "Ciocolată",
+    "points": 6
+   },
+   {
+    "text": "Scorțișoară",
+    "points": 4
+   },
+   {
+    "text": "Mac",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "question": "Ce ține o femeie în portbagajul mașinii ei?",
+  "answers": [
+   {
+    "text": "Roată de rezervă",
+    "points": 24
+   },
+   {
+    "text": "Pantofi",
+    "points": 18
+   },
+   {
+    "text": "Haine",
+    "points": 15
+   },
+   {
+    "text": "Trusă medicală",
+    "points": 11
+   },
+   {
+    "text": "Geantă",
+    "points": 10
+   },
+   {
+    "text": "Cric",
+    "points": 9
+   },
+   {
+    "text": "Cumpărături",
+    "points": 6
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "question": "Dacă mâncarea de pe foc s-a ars, ce altceva pregătește rapid soția?",
+  "answers": [
+   {
+    "text": "Cartofi prăjiți",
+    "points": 28
+   },
+   {
+    "text": "Omletă",
+    "points": 23
+   },
+   {
+    "text": "Salată",
+    "points": 17
+   },
+   {
+    "text": "Ouă ochiuri",
+    "points": 11
+   },
+   {
+    "text": "Sandviș",
+    "points": 8
+   },
+   {
+    "text": "Friptură / Grătar",
+    "points": 7
+   },
+   {
+    "text": "Pizza",
+    "points": 6
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "question": "Ce fructe folosește un barman pentru cocktailuri?",
+  "answers": [
+   {
+    "text": "Portocală",
+    "points": 28
+   },
+   {
+    "text": "Lămâie",
+    "points": 24
+   },
+   {
+    "text": "Ananas",
+    "points": 17
+   },
+   {
+    "text": "Kiwi",
+    "points": 9
+   },
+   {
+    "text": "Banană",
+    "points": 7
+   },
+   {
+    "text": "Căpșună",
+    "points": 6
+   },
+   {
+    "text": "Măr",
+    "points": 5
+   },
+   {
+    "text": "Cireașă",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "question": "Completează: «Am fost pe la vecini și casa lor mi s-a părut foarte...»",
+  "answers": [
+   {
+    "text": "Curată",
+    "points": 22
+   },
+   {
+    "text": "Frumoasă",
+    "points": 17
+   },
+   {
+    "text": "Mică",
+    "points": 15
+   },
+   {
+    "text": "Mare",
+    "points": 14
+   },
+   {
+    "text": "Murdară",
+    "points": 12
+   },
+   {
+    "text": "Dezordonată",
+    "points": 6
+   },
+   {
+    "text": "Luxoasă",
+    "points": 6
+   },
+   {
+    "text": "Luminoasă",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "question": "În ce vehicul urcă mulți pasageri?",
+  "answers": [
+   {
+    "text": "Autobuz",
+    "points": 29
+   },
+   {
+    "text": "Tren",
+    "points": 21
+   },
+   {
+    "text": "Avion",
+    "points": 13
+   },
+   {
+    "text": "Tramvai",
+    "points": 11
+   },
+   {
+    "text": "Autocar",
+    "points": 9
+   },
+   {
+    "text": "Metrou",
+    "points": 8
+   },
+   {
+    "text": "Microbuz",
+    "points": 7
+   },
+   {
+    "text": "Troleibuz",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "question": "Ce tăiați în jumătate înainte de a mânca?",
+  "answers": [
+   {
+    "text": "Pepene",
+    "points": 33
+   },
+   {
+    "text": "Măr",
+    "points": 30
+   },
+   {
+    "text": "Pâine",
+    "points": 13
+   },
+   {
+    "text": "Pară",
+    "points": 8
+   },
+   {
+    "text": "Roșie",
+    "points": 7
+   },
+   {
+    "text": "Ou",
+    "points": 5
+   },
+   {
+    "text": "Avocado",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "question": "Ce legumă este mai bună murată decât crudă?",
+  "answers": [
+   {
+    "text": "Castravete",
+    "points": 34
+   },
+   {
+    "text": "Varză",
+    "points": 21
+   },
+   {
+    "text": "Gogonea",
+    "points": 15
+   },
+   {
+    "text": "Gogoșar",
+    "points": 12
+   },
+   {
+    "text": "Conopidă",
+    "points": 8
+   },
+   {
+    "text": "Morcov",
+    "points": 6
+   },
+   {
+    "text": "Ceapă",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "question": "Ce aliment se găsește sub formă de boabe?",
+  "answers": [
+   {
+    "text": "Fasole",
+    "points": 25
+   },
+   {
+    "text": "Mazăre",
+    "points": 22
+   },
+   {
+    "text": "Cafea",
+    "points": 12
+   },
+   {
+    "text": "Orez",
+    "points": 11
+   },
+   {
+    "text": "Porumb",
+    "points": 9
+   },
+   {
+    "text": "Alune",
+    "points": 6
+   },
+   {
+    "text": "Piper",
+    "points": 5
+   },
+   {
+    "text": "Struguri",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "question": "Completează: «Când vrei să faci o cafea, ai nevoie neapărat de...»",
+  "answers": [
+   {
+    "text": "Cafea",
+    "points": 49
+   },
+   {
+    "text": "Apă",
+    "points": 17
+   },
+   {
+    "text": "Ibric",
+    "points": 12
+   },
+   {
+    "text": "Foc",
+    "points": 9
+   },
+   {
+    "text": "Cană / Ceașcă",
+    "points": 6
+   },
+   {
+    "text": "Zahăr",
+    "points": 3
+   },
+   {
+    "text": "Linguriță",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "question": "Ce cultivă un fermier?",
+  "answers": [
+   {
+    "text": "Porumb",
+    "points": 24
+   },
+   {
+    "text": "Grâu",
+    "points": 21
+   },
+   {
+    "text": "Cartofi",
+    "points": 16
+   },
+   {
+    "text": "Roșii",
+    "points": 12
+   },
+   {
+    "text": "Morcovi",
+    "points": 9
+   },
+   {
+    "text": "Ceapă",
+    "points": 8
+   },
+   {
+    "text": "Varză",
+    "points": 7
+   },
+   {
+    "text": "Pepeni",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "question": "Mirosul cărui fruct ne amintește de vară?",
+  "answers": [
+   {
+    "text": "Căpșună",
+    "points": 25
+   },
+   {
+    "text": "Cireașă",
+    "points": 23
+   },
+   {
+    "text": "Pepene",
+    "points": 20
+   },
+   {
+    "text": "Piersică",
+    "points": 11
+   },
+   {
+    "text": "Caisă",
+    "points": 7
+   },
+   {
+    "text": "Măr",
+    "points": 6
+   },
+   {
+    "text": "Pară",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "question": "Ce poți cumpăra de la o fermă?",
+  "answers": [
+   {
+    "text": "Ouă",
+    "points": 28
+   },
+   {
+    "text": "Lapte",
+    "points": 20
+   },
+   {
+    "text": "Brânză",
+    "points": 18
+   },
+   {
+    "text": "Animale",
+    "points": 10
+   },
+   {
+    "text": "Păsări",
+    "points": 9
+   },
+   {
+    "text": "Legume",
+    "points": 6
+   },
+   {
+    "text": "Fructe",
+    "points": 5
+   },
+   {
+    "text": "Preparate din carne",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "question": "Completează: «Eu mă duc să mă culc. Îmi este brusc somn după ce am băut...»",
+  "answers": [
+   {
+    "text": "Vin",
+    "points": 34
+   },
+   {
+    "text": "Bere",
+    "points": 18
+   },
+   {
+    "text": "Lapte",
+    "points": 15
+   },
+   {
+    "text": "Cafea",
+    "points": 11
+   },
+   {
+    "text": "Ceai",
+    "points": 10
+   },
+   {
+    "text": "Țuică",
+    "points": 6
+   },
+   {
+    "text": "Votcă",
+    "points": 4
+   },
+   {
+    "text": "Lichior",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "question": "În afară de a le împleti părul, ce le mai fac fetițele păpușilor lor?",
+  "answers": [
+   {
+    "text": "Hăinuțe",
+    "points": 23
+   },
+   {
+    "text": "Le piaptănă",
+    "points": 17
+   },
+   {
+    "text": "Le îmbracă",
+    "points": 16
+   },
+   {
+    "text": "Le tund",
+    "points": 15
+   },
+   {
+    "text": "Le machiază",
+    "points": 14
+   },
+   {
+    "text": "Le spală",
+    "points": 13
+   },
+   {
+    "text": "Le parfumează",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "question": "Ce bucăți de fructe puteți găsi într-o ciocolată?",
+  "answers": [
+   {
+    "text": "Alune",
+    "points": 30
+   },
+   {
+    "text": "Stafide",
+    "points": 27
+   },
+   {
+    "text": "Portocale",
+    "points": 13
+   },
+   {
+    "text": "Căpșune",
+    "points": 12
+   },
+   {
+    "text": "Cireșe",
+    "points": 8
+   },
+   {
+    "text": "Vișine",
+    "points": 7
+   },
+   {
+    "text": "Nuci",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "question": "Ce plantă țin oamenii în casă?",
+  "answers": [
+   {
+    "text": "Ficus",
+    "points": 33
+   },
+   {
+    "text": "Mușcată",
+    "points": 31
+   },
+   {
+    "text": "Cactus",
+    "points": 10
+   },
+   {
+    "text": "Trandafir",
+    "points": 9
+   },
+   {
+    "text": "Ferigă",
+    "points": 6
+   },
+   {
+    "text": "Aloe Vera",
+    "points": 4
+   },
+   {
+    "text": "Lămâi",
+    "points": 3
+   },
+   {
+    "text": "Crizantemă",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "question": "Ce articol vestimentar pare că a intrat la apă dacă îl porți imediat după sărbătorile de iarnă?",
+  "answers": [
+   {
+    "text": "Pantaloni",
+    "points": 30
+   },
+   {
+    "text": "Cămașă",
+    "points": 23
+   },
+   {
+    "text": "Bluză",
+    "points": 12
+   },
+   {
+    "text": "Rochie",
+    "points": 11
+   },
+   {
+    "text": "Sacou",
+    "points": 10
+   },
+   {
+    "text": "Fustă",
+    "points": 6
+   },
+   {
+    "text": "Tricou",
+    "points": 5
+   },
+   {
+    "text": "Maiou",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "question": "Ce au în baie în dublu exemplar: unul pentru el și unul pentru ea?",
+  "answers": [
+   {
+    "text": "Șampon",
+    "points": 26
+   },
+   {
+    "text": "Periuță de dinți",
+    "points": 23
+   },
+   {
+    "text": "Săpun / Gel de duș",
+    "points": 18
+   },
+   {
+    "text": "Pastă de dinți",
+    "points": 13
+   },
+   {
+    "text": "Deodorant",
+    "points": 11
+   },
+   {
+    "text": "Cremă",
+    "points": 3
+   },
+   {
+    "text": "Parfum",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "question": "Numește un tip de pâine.",
+  "answers": [
+   {
+    "text": "Graham",
+    "points": 29
+   },
+   {
+    "text": "Neagră",
+    "points": 28
+   },
+   {
+    "text": "Franzelă",
+    "points": 14
+   },
+   {
+    "text": "De secară",
+    "points": 8
+   },
+   {
+    "text": "Pave",
+    "points": 6
+   },
+   {
+    "text": "Albă",
+    "points": 5
+   },
+   {
+    "text": "Baghetă",
+    "points": 3
+   },
+   {
+    "text": "Chiflă",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "question": "Ce bei dintr-o cană?",
+  "answers": [
+   {
+    "text": "Ceai",
+    "points": 24
+   },
+   {
+    "text": "Cafea",
+    "points": 20
+   },
+   {
+    "text": "Apă",
+    "points": 19
+   },
+   {
+    "text": "Lapte",
+    "points": 17
+   },
+   {
+    "text": "Vin",
+    "points": 9
+   },
+   {
+    "text": "Suc",
+    "points": 5
+   },
+   {
+    "text": "Bere",
+    "points": 3
+   },
+   {
+    "text": "Ciocolată caldă",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "question": "Cu ce mai poate fi umplută o plăcintă, în afară de mere?",
+  "answers": [
+   {
+    "text": "Dovleac",
+    "points": 43
+   },
+   {
+    "text": "Brânză",
+    "points": 34
+   },
+   {
+    "text": "Carne",
+    "points": 10
+   },
+   {
+    "text": "Vișine",
+    "points": 4
+   },
+   {
+    "text": "Caise",
+    "points": 4
+   },
+   {
+    "text": "Prune",
+    "points": 3
+   },
+   {
+    "text": "Spanac",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "question": "În ce fruct își doresc copiii să se costumeze pentru serbare?",
+  "answers": [
+   {
+    "text": "Banană",
+    "points": 22
+   },
+   {
+    "text": "Pepene",
+    "points": 19
+   },
+   {
+    "text": "Pară",
+    "points": 16
+   },
+   {
+    "text": "Măr",
+    "points": 15
+   },
+   {
+    "text": "Căpșună",
+    "points": 13
+   },
+   {
+    "text": "Portocală",
+    "points": 6
+   },
+   {
+    "text": "Gutuie",
+    "points": 4
+   },
+   {
+    "text": "Piersică",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "question": "Ce personaj de basm apare des în cărțile de colorat?",
+  "answers": [
+   {
+    "text": "Albă ca Zăpada",
+    "points": 25
+   },
+   {
+    "text": "Cenușăreasa",
+    "points": 15
+   },
+   {
+    "text": "Făt-Frumos",
+    "points": 12
+   },
+   {
+    "text": "Zmeu",
+    "points": 11
+   },
+   {
+    "text": "Zână",
+    "points": 10
+   },
+   {
+    "text": "Ileana Cosânzeana",
+    "points": 9
+   },
+   {
+    "text": "Scufița Roșie",
+    "points": 7
+   },
+   {
+    "text": "Pinocchio",
+    "points": 6
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "question": "Ce mănânci feliat la micul dejun?",
+  "answers": [
+   {
+    "text": "Salam",
+    "points": 23
+   },
+   {
+    "text": "Cașcaval",
+    "points": 20
+   },
+   {
+    "text": "Pâine",
+    "points": 19
+   },
+   {
+    "text": "Ou",
+    "points": 15
+   },
+   {
+    "text": "Șuncă",
+    "points": 13
+   },
+   {
+    "text": "Parizer",
+    "points": 5
+   },
+   {
+    "text": "Unt",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "question": "Ce fel de mâncare întorci cu ajutorul unei spatule?",
+  "answers": [
+   {
+    "text": "Omletă / Ou ochi",
+    "points": 40
+   },
+   {
+    "text": "Clătită",
+    "points": 18
+   },
+   {
+    "text": "Friptură",
+    "points": 12
+   },
+   {
+    "text": "Cartofi",
+    "points": 9
+   },
+   {
+    "text": "Șnițel",
+    "points": 6
+   },
+   {
+    "text": "Chiftea",
+    "points": 5
+   },
+   {
+    "text": "Gogoși",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "question": "Ce scoateți afară ca să aerisiți?",
+  "answers": [
+   {
+    "text": "Cearșaf",
+    "points": 28
+   },
+   {
+    "text": "Pătură",
+    "points": 25
+   },
+   {
+    "text": "Plapumă",
+    "points": 15
+   },
+   {
+    "text": "Perne",
+    "points": 14
+   },
+   {
+    "text": "Pijama",
+    "points": 10
+   },
+   {
+    "text": "Covor",
+    "points": 5
+   },
+   {
+    "text": "Palton",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "question": "Cu ce ocazie dau oamenii o petrecere?",
+  "answers": [
+   {
+    "text": "Aniversare",
+    "points": 49
+   },
+   {
+    "text": "Onomastică",
+    "points": 24
+   },
+   {
+    "text": "Sărbători religioase",
+    "points": 10
+   },
+   {
+    "text": "Nuntă",
+    "points": 6
+   },
+   {
+    "text": "Botez",
+    "points": 5
+   },
+   {
+    "text": "Revelion",
+    "points": 4
+   },
+   {
+    "text": "Absolvire",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "question": "Unde poți vedea un pește?",
+  "answers": [
+   {
+    "text": "Acvariu",
+    "points": 45
+   },
+   {
+    "text": "Baltă",
+    "points": 18
+   },
+   {
+    "text": "Mare",
+    "points": 16
+   },
+   {
+    "text": "Pescărie",
+    "points": 9
+   },
+   {
+    "text": "Ocean",
+    "points": 5
+   },
+   {
+    "text": "Râu",
+    "points": 4
+   },
+   {
+    "text": "Delfinariu",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "question": "De ce viețuitoare din ogradă i-ar putea fi frică unui orășean?",
+  "answers": [
+   {
+    "text": "Curcan",
+    "points": 27
+   },
+   {
+    "text": "Vacă",
+    "points": 21
+   },
+   {
+    "text": "Gâscă",
+    "points": 15
+   },
+   {
+    "text": "Câine",
+    "points": 12
+   },
+   {
+    "text": "Cal",
+    "points": 8
+   },
+   {
+    "text": "Porc",
+    "points": 7
+   },
+   {
+    "text": "Cocoș",
+    "points": 6
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "question": "Ce țineți de obicei lângă pat?",
+  "answers": [
+   {
+    "text": "Apă",
+    "points": 49
+   },
+   {
+    "text": "Telefon",
+    "points": 17
+   },
+   {
+    "text": "Papuci",
+    "points": 9
+   },
+   {
+    "text": "Veioză",
+    "points": 7
+   },
+   {
+    "text": "Noptieră",
+    "points": 5
+   },
+   {
+    "text": "Telecomandă",
+    "points": 5
+   },
+   {
+    "text": "Încărcător",
+    "points": 4
+   },
+   {
+    "text": "Carte",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "question": "Ce pasăre este albă?",
+  "answers": [
+   {
+    "text": "Lebădă",
+    "points": 36
+   },
+   {
+    "text": "Porumbel",
+    "points": 24
+   },
+   {
+    "text": "Barză",
+    "points": 12
+   },
+   {
+    "text": "Pelican",
+    "points": 12
+   },
+   {
+    "text": "Pescăruș",
+    "points": 8
+   },
+   {
+    "text": "Găină",
+    "points": 3
+   },
+   {
+    "text": "Gâscă",
+    "points": 3
+   },
+   {
+    "text": "Bufniță",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "question": "Ce fruct mic crește în pom?",
+  "answers": [
+   {
+    "text": "Cireașă",
+    "points": 42
+   },
+   {
+    "text": "Corcodușă",
+    "points": 19
+   },
+   {
+    "text": "Prună",
+    "points": 10
+   },
+   {
+    "text": "Nucă",
+    "points": 6
+   },
+   {
+    "text": "Vișină",
+    "points": 5
+   },
+   {
+    "text": "Dudă",
+    "points": 4
+   },
+   {
+    "text": "Curmală",
+    "points": 3
+   },
+   {
+    "text": "Smochină",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "question": "Ce au câinii și nu au oamenii?",
+  "answers": [
+   {
+    "text": "Coadă",
+    "points": 33
+   },
+   {
+    "text": "Blană",
+    "points": 21
+   },
+   {
+    "text": "Patru picioare",
+    "points": 18
+   },
+   {
+    "text": "Pernuțe",
+    "points": 8
+   },
+   {
+    "text": "Lătrat",
+    "points": 5
+   },
+   {
+    "text": "Miros fin",
+    "points": 4
+   },
+   {
+    "text": "Gheare",
+    "points": 3
+   },
+   {
+    "text": "Bot",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "question": "În afară de mâncare, ce mai pui pe masă?",
+  "answers": [
+   {
+    "text": "Băuturi",
+    "points": 28
+   },
+   {
+    "text": "Veselă",
+    "points": 17
+   },
+   {
+    "text": "Tacâmuri",
+    "points": 15
+   },
+   {
+    "text": "Sare / Piper",
+    "points": 12
+   },
+   {
+    "text": "Șervețele",
+    "points": 10
+   },
+   {
+    "text": "Față de masă",
+    "points": 8
+   },
+   {
+    "text": "Flori",
+    "points": 4
+   },
+   {
+    "text": "Scobitori",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "question": "Ce poți face cu înghețata?",
+  "answers": [
+   {
+    "text": "O mănânci",
+    "points": 25
+   },
+   {
+    "text": "Tort",
+    "points": 23
+   },
+   {
+    "text": "O scapi pe jos",
+    "points": 16
+   },
+   {
+    "text": "Frappe",
+    "points": 10
+   },
+   {
+    "text": "Te murdărești",
+    "points": 8
+   },
+   {
+    "text": "Clătite",
+    "points": 7
+   },
+   {
+    "text": "O bagi în frigider",
+    "points": 6
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "question": "Completează: «Am plecat la cules de...»",
+  "answers": [
+   {
+    "text": "Struguri",
+    "points": 34
+   },
+   {
+    "text": "Căpșune",
+    "points": 16
+   },
+   {
+    "text": "Mure",
+    "points": 15
+   },
+   {
+    "text": "Ciuperci",
+    "points": 9
+   },
+   {
+    "text": "Porumb",
+    "points": 8
+   },
+   {
+    "text": "Mere",
+    "points": 7
+   },
+   {
+    "text": "Prune",
+    "points": 6
+   },
+   {
+    "text": "Cireșe",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "question": "Ce poți vedea pe parbrizul unei mașini?",
+  "answers": [
+   {
+    "text": "Ștergătoare",
+    "points": 35
+   },
+   {
+    "text": "Amendă",
+    "points": 17
+   },
+   {
+    "text": "Viniete",
+    "points": 13
+   },
+   {
+    "text": "Găinaț",
+    "points": 10
+   },
+   {
+    "text": "Gheață",
+    "points": 9
+   },
+   {
+    "text": "Frunze",
+    "points": 8
+   },
+   {
+    "text": "Semn de începător",
+    "points": 4
+   },
+   {
+    "text": "Număr de telefon",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "question": "Ce instrument muzical te asiguri că este curat pentru că urmează să pui gura pe el?",
+  "answers": [
+   {
+    "text": "Nai",
+    "points": 31
+   },
+   {
+    "text": "Flaut",
+    "points": 22
+   },
+   {
+    "text": "Fluier",
+    "points": 20
+   },
+   {
+    "text": "Saxofon",
+    "points": 11
+   },
+   {
+    "text": "Trompetă",
+    "points": 9
+   },
+   {
+    "text": "Clarinet",
+    "points": 4
+   },
+   {
+    "text": "Oboi",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "question": "Ce culoare poate avea un lac la apus?",
+  "answers": [
+   {
+    "text": "Roșu",
+    "points": 30
+   },
+   {
+    "text": "Albastru",
+    "points": 25
+   },
+   {
+    "text": "Verde",
+    "points": 11
+   },
+   {
+    "text": "Negru",
+    "points": 10
+   },
+   {
+    "text": "Galben",
+    "points": 9
+   },
+   {
+    "text": "Portocaliu",
+    "points": 8
+   },
+   {
+    "text": "Cenușiu",
+    "points": 7
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "question": "Ce insectă are mai multe culori?",
+  "answers": [
+   {
+    "text": "Fluturele",
+    "points": 33
+   },
+   {
+    "text": "Albina",
+    "points": 17
+   },
+   {
+    "text": "Libelula",
+    "points": 14
+   },
+   {
+    "text": "Buburuza",
+    "points": 12
+   },
+   {
+    "text": "Gândacul",
+    "points": 10
+   },
+   {
+    "text": "Licuriciul",
+    "points": 8
+   },
+   {
+    "text": "Musca",
+    "points": 6
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "question": "Ce mai cumperi în fiecare zi, în afară de pâine?",
+  "answers": [
+   {
+    "text": "Lapte",
+    "points": 30
+   },
+   {
+    "text": "Apă",
+    "points": 23
+   },
+   {
+    "text": "Ziare",
+    "points": 12
+   },
+   {
+    "text": "Fructe",
+    "points": 11
+   },
+   {
+    "text": "Legume",
+    "points": 10
+   },
+   {
+    "text": "Tutun",
+    "points": 6
+   },
+   {
+    "text": "Suc",
+    "points": 5
+   },
+   {
+    "text": "Covrigi",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "question": "Ce pom nu crește în România, dar totuși îi mâncăm fructele?",
+  "answers": [
+   {
+    "text": "Bananier",
+    "points": 35
+   },
+   {
+    "text": "Portocal",
+    "points": 27
+   },
+   {
+    "text": "Mango",
+    "points": 8
+   },
+   {
+    "text": "Ananas",
+    "points": 7
+   },
+   {
+    "text": "Lămâi",
+    "points": 6
+   },
+   {
+    "text": "Avocado",
+    "points": 4
+   },
+   {
+    "text": "Măslin",
+    "points": 3
+   },
+   {
+    "text": "Kiwi",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "question": "Ce mai merge lângă o ceafă de porc, în afară de cartofi prăjiți?",
+  "answers": [
+   {
+    "text": "Piure",
+    "points": 24
+   },
+   {
+    "text": "Murături",
+    "points": 20
+   },
+   {
+    "text": "Salată",
+    "points": 14
+   },
+   {
+    "text": "Orez",
+    "points": 13
+   },
+   {
+    "text": "Legume la grătar",
+    "points": 8
+   },
+   {
+    "text": "Usturoi",
+    "points": 5
+   },
+   {
+    "text": "Cartofi copți",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "question": "Ce ustensile de bucătărie folosești rar?",
+  "answers": [
+   {
+    "text": "Polonic",
+    "points": 25
+   },
+   {
+    "text": "Tel",
+    "points": 18
+   },
+   {
+    "text": "Spumieră",
+    "points": 14
+   },
+   {
+    "text": "Făcăleț",
+    "points": 10
+   },
+   {
+    "text": "Strecurătoare",
+    "points": 8
+   },
+   {
+    "text": "Mixer",
+    "points": 7
+   },
+   {
+    "text": "Clește",
+    "points": 6
+   },
+   {
+    "text": "Spatulă",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "question": "Ce stil de dans se dansează într-o competiție sportivă?",
+  "answers": [
+   {
+    "text": "Tango",
+    "points": 21
+   },
+   {
+    "text": "Vals",
+    "points": 18
+   },
+   {
+    "text": "Samba",
+    "points": 15
+   },
+   {
+    "text": "Salsa",
+    "points": 12
+   },
+   {
+    "text": "Cha-Cha",
+    "points": 11
+   },
+   {
+    "text": "Rumba",
+    "points": 10
+   },
+   {
+    "text": "Dans modern",
+    "points": 9
+   },
+   {
+    "text": "Twist",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "question": "Ce băuturi cumperi de pe pârtie?",
+  "answers": [
+   {
+    "text": "Vin fiert",
+    "points": 39
+   },
+   {
+    "text": "Ceai",
+    "points": 28
+   },
+   {
+    "text": "Țuică fiartă",
+    "points": 12
+   },
+   {
+    "text": "Ciocolată caldă",
+    "points": 10
+   },
+   {
+    "text": "Cafea",
+    "points": 4
+   },
+   {
+    "text": "Votcă",
+    "points": 3
+   },
+   {
+    "text": "Suc",
+    "points": 2
+   },
+   {
+    "text": "Apă",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "question": "Ce fructe poți pune într-un tort?",
+  "answers": [
+   {
+    "text": "Ananas",
+    "points": 24
+   },
+   {
+    "text": "Banane",
+    "points": 18
+   },
+   {
+    "text": "Portocale",
+    "points": 13
+   },
+   {
+    "text": "Kiwi",
+    "points": 10
+   },
+   {
+    "text": "Cireșe",
+    "points": 9
+   },
+   {
+    "text": "Căpșune",
+    "points": 7
+   },
+   {
+    "text": "Mere",
+    "points": 6
+   },
+   {
+    "text": "Vișine",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "question": "Aroma cărui fruct îți rămâne pe piele după ce te dai cu cremă de corp?",
+  "answers": [
+   {
+    "text": "Căpșună",
+    "points": 25
+   },
+   {
+    "text": "Piersică",
+    "points": 20
+   },
+   {
+    "text": "Banană",
+    "points": 17
+   },
+   {
+    "text": "Cocos",
+    "points": 14
+   },
+   {
+    "text": "Caisă",
+    "points": 6
+   },
+   {
+    "text": "Cireașă",
+    "points": 5
+   },
+   {
+    "text": "Portocală",
+    "points": 4
+   },
+   {
+    "text": "Mango",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "question": "Dacă ai primi o carte poștală de la Moș Crăciun, ce ar fi desenat pe ea?",
+  "answers": [
+   {
+    "text": "Reni",
+    "points": 24
+   },
+   {
+    "text": "Sanie",
+    "points": 22
+   },
+   {
+    "text": "Brazi",
+    "points": 15
+   },
+   {
+    "text": "Cadou",
+    "points": 14
+   },
+   {
+    "text": "Om de zăpadă",
+    "points": 7
+   },
+   {
+    "text": "Moș Crăciun",
+    "points": 5
+   },
+   {
+    "text": "Spiriduși",
+    "points": 4
+   },
+   {
+    "text": "Fulgi",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "question": "Ce găsești roșu la piață?",
+  "answers": [
+   {
+    "text": "Roșii",
+    "points": 34
+   },
+   {
+    "text": "Ardei / Gogoșari",
+    "points": 27
+   },
+   {
+    "text": "Pepene",
+    "points": 10
+   },
+   {
+    "text": "Mere",
+    "points": 9
+   },
+   {
+    "text": "Ceapă",
+    "points": 7
+   },
+   {
+    "text": "Ridichi",
+    "points": 6
+   },
+   {
+    "text": "Rodii",
+    "points": 4
+   },
+   {
+    "text": "Sfeclă",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "question": "Pentru ce fel de flori ai nevoie de o vază mare?",
+  "answers": [
+   {
+    "text": "Crini",
+    "points": 40
+   },
+   {
+    "text": "Gladiole",
+    "points": 23
+   },
+   {
+    "text": "Trandafiri",
+    "points": 17
+   },
+   {
+    "text": "Crizanteme",
+    "points": 7
+   },
+   {
+    "text": "Bujori",
+    "points": 6
+   },
+   {
+    "text": "Cale",
+    "points": 4
+   },
+   {
+    "text": "Floarea-soarelui",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "question": "Ce culoare aleg de obicei femeile când își cumpără o mașină?",
+  "answers": [
+   {
+    "text": "Roșu",
+    "points": 45
+   },
+   {
+    "text": "Roz",
+    "points": 25
+   },
+   {
+    "text": "Mov",
+    "points": 7
+   },
+   {
+    "text": "Alb",
+    "points": 6
+   },
+   {
+    "text": "Galben",
+    "points": 6
+   },
+   {
+    "text": "Albastru",
+    "points": 4
+   },
+   {
+    "text": "Negru",
+    "points": 4
+   },
+   {
+    "text": "Gri / Argintiu",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "question": "Completează: «Hai să mergem în pădure să culegem...»",
+  "answers": [
+   {
+    "text": "Mure",
+    "points": 41
+   },
+   {
+    "text": "Fragi",
+    "points": 15
+   },
+   {
+    "text": "Ciuperci",
+    "points": 13
+   },
+   {
+    "text": "Zmeură",
+    "points": 9
+   },
+   {
+    "text": "Alune",
+    "points": 8
+   },
+   {
+    "text": "Urzici",
+    "points": 6
+   },
+   {
+    "text": "Ghiocei",
+    "points": 5
+   },
+   {
+    "text": "Afine",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "question": "Ce animale apar de obicei într-o carte de colorat?",
+  "answers": [
+   {
+    "text": "Urs",
+    "points": 26
+   },
+   {
+    "text": "Iepure",
+    "points": 24
+   },
+   {
+    "text": "Câine",
+    "points": 15
+   },
+   {
+    "text": "Pisică",
+    "points": 10
+   },
+   {
+    "text": "Leu",
+    "points": 7
+   },
+   {
+    "text": "Girafă",
+    "points": 5
+   },
+   {
+    "text": "Șoricel",
+    "points": 5
+   },
+   {
+    "text": "Cal",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "question": "Când mergeți la picnic, ce vietăți puteți vedea în iarbă?",
+  "answers": [
+   {
+    "text": "Furnică",
+    "points": 44
+   },
+   {
+    "text": "Greiere",
+    "points": 16
+   },
+   {
+    "text": "Gândac",
+    "points": 9
+   },
+   {
+    "text": "Râmă",
+    "points": 8
+   },
+   {
+    "text": "Lăcustă",
+    "points": 6
+   },
+   {
+    "text": "Șarpe",
+    "points": 5
+   },
+   {
+    "text": "Șopârlă",
+    "points": 4
+   },
+   {
+    "text": "Fluture",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "question": "Ce mănânci cu o ceapă roșie?",
+  "answers": [
+   {
+    "text": "Slănină / Șuncă",
+    "points": 36
+   },
+   {
+    "text": "Brânză",
+    "points": 35
+   },
+   {
+    "text": "Fasole",
+    "points": 10
+   },
+   {
+    "text": "Ciorbă",
+    "points": 9
+   },
+   {
+    "text": "Salată",
+    "points": 4
+   },
+   {
+    "text": "Roșii",
+    "points": 4
+   },
+   {
+    "text": "Cartofi",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "question": "Din ce poate fi făcută o fustă?",
+  "answers": [
+   {
+    "text": "Stofă",
+    "points": 36
+   },
+   {
+    "text": "Mătase",
+    "points": 21
+   },
+   {
+    "text": "Bumbac",
+    "points": 16
+   },
+   {
+    "text": "Piele",
+    "points": 10
+   },
+   {
+    "text": "Lână",
+    "points": 8
+   },
+   {
+    "text": "Satin",
+    "points": 4
+   },
+   {
+    "text": "Catifea",
+    "points": 3
+   },
+   {
+    "text": "Dantelă",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "question": "Ce arbore are coroana frumos colorată toamna?",
+  "answers": [
+   {
+    "text": "Stejar",
+    "points": 37
+   },
+   {
+    "text": "Brad",
+    "points": 12
+   },
+   {
+    "text": "Castan",
+    "points": 8
+   },
+   {
+    "text": "Arțar",
+    "points": 7
+   },
+   {
+    "text": "Nuc",
+    "points": 6
+   },
+   {
+    "text": "Tei",
+    "points": 4
+   },
+   {
+    "text": "Plop",
+    "points": 4
+   },
+   {
+    "text": "Salcâm",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "question": "Ce vezi în camera bebelușului?",
+  "answers": [
+   {
+    "text": "Pătuț",
+    "points": 27
+   },
+   {
+    "text": "Jucării",
+    "points": 24
+   },
+   {
+    "text": "Scutece",
+    "points": 17
+   },
+   {
+    "text": "Biberon",
+    "points": 14
+   },
+   {
+    "text": "Suzetă",
+    "points": 11
+   },
+   {
+    "text": "Leagăn",
+    "points": 4
+   },
+   {
+    "text": "Pernă",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "question": "Ce vietate poți vedea pe acoperișul unei case?",
+  "answers": [
+   {
+    "text": "Porumbel",
+    "points": 26
+   },
+   {
+    "text": "Pisică",
+    "points": 18
+   },
+   {
+    "text": "Cioară",
+    "points": 18
+   },
+   {
+    "text": "Barză",
+    "points": 9
+   },
+   {
+    "text": "Vrabie",
+    "points": 7
+   },
+   {
+    "text": "Cucuvea",
+    "points": 5
+   },
+   {
+    "text": "Cocoș",
+    "points": 4
+   },
+   {
+    "text": "Rândunică",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "question": "În afară de limonadă, la ce mai folosești sucul de lămâie?",
+  "answers": [
+   {
+    "text": "Maioneză",
+    "points": 22
+   },
+   {
+    "text": "Ciorbă / Supă",
+    "points": 20
+   },
+   {
+    "text": "Pește",
+    "points": 14
+   },
+   {
+    "text": "Salată",
+    "points": 13
+   },
+   {
+    "text": "Curățat",
+    "points": 10
+   },
+   {
+    "text": "Ceai",
+    "points": 7
+   },
+   {
+    "text": "Conserve",
+    "points": 7
+   },
+   {
+    "text": "Prăjituri",
+    "points": 6
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "question": "Ce fructe cumperi cel mai des vara?",
+  "answers": [
+   {
+    "text": "Pepene",
+    "points": 35
+   },
+   {
+    "text": "Caise",
+    "points": 18
+   },
+   {
+    "text": "Cireșe",
+    "points": 15
+   },
+   {
+    "text": "Mere",
+    "points": 12
+   },
+   {
+    "text": "Piersici",
+    "points": 7
+   },
+   {
+    "text": "Struguri",
+    "points": 6
+   },
+   {
+    "text": "Vișine",
+    "points": 3
+   },
+   {
+    "text": "Căpșune",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "question": "Ce eveniment se poate desfășura într-un cort?",
+  "answers": [
+   {
+    "text": "Nuntă",
+    "points": 45
+   },
+   {
+    "text": "Botez",
+    "points": 20
+   },
+   {
+    "text": "Aniversare",
+    "points": 10
+   },
+   {
+    "text": "Spectacol / Circ",
+    "points": 9
+   },
+   {
+    "text": "Petrecere",
+    "points": 6
+   },
+   {
+    "text": "Serbare",
+    "points": 4
+   },
+   {
+    "text": "Parastas",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "question": "Ce fructe nu găsești să cumperi de pe marginea unui drum național?",
+  "answers": [
+   {
+    "text": "Banane",
+    "points": 29
+   },
+   {
+    "text": "Portocale",
+    "points": 16
+   },
+   {
+    "text": "Ananas",
+    "points": 13
+   },
+   {
+    "text": "Mango",
+    "points": 10
+   },
+   {
+    "text": "Kiwi",
+    "points": 8
+   },
+   {
+    "text": "Rodii",
+    "points": 4
+   },
+   {
+    "text": "Avocado",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "question": "Cu ce ocazie le fac părinții poze copiilor?",
+  "answers": [
+   {
+    "text": "Zi de naștere",
+    "points": 30
+   },
+   {
+    "text": "Onomastică",
+    "points": 28
+   },
+   {
+    "text": "Serbare",
+    "points": 14
+   },
+   {
+    "text": "Început / Final de școală",
+    "points": 11
+   },
+   {
+    "text": "Amintire de vacanță",
+    "points": 7
+   },
+   {
+    "text": "Sărbători",
+    "points": 4
+   },
+   {
+    "text": "Festivitate de premiere",
+    "points": 3
+   },
+   {
+    "text": "Aparat foto nou",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "question": "De ce ai nevoie să speli un câine mare?",
+  "answers": [
+   {
+    "text": "Șampon",
+    "points": 31
+   },
+   {
+    "text": "Furtun",
+    "points": 22
+   },
+   {
+    "text": "Apă",
+    "points": 16
+   },
+   {
+    "text": "Perie",
+    "points": 12
+   },
+   {
+    "text": "Cadă",
+    "points": 11
+   },
+   {
+    "text": "Răbdare",
+    "points": 3
+   },
+   {
+    "text": "Spațiu",
+    "points": 2
+   },
+   {
+    "text": "Forță",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "question": "În afară de făină, ce ingrediente folosești când faci cozonac?",
+  "answers": [
+   {
+    "text": "Ouă",
+    "points": 28
+   },
+   {
+    "text": "Drojdie",
+    "points": 19
+   },
+   {
+    "text": "Lapte",
+    "points": 13
+   },
+   {
+    "text": "Nucă",
+    "points": 13
+   },
+   {
+    "text": "Zahăr",
+    "points": 10
+   },
+   {
+    "text": "Unt",
+    "points": 5
+   },
+   {
+    "text": "Ulei",
+    "points": 5
+   },
+   {
+    "text": "Rahat",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "question": "Ce instrument muzical de jucărie preferă părinții să cumpere în locul celui adevărat?",
+  "answers": [
+   {
+    "text": "Tobă",
+    "points": 21
+   },
+   {
+    "text": "Vioară",
+    "points": 19
+   },
+   {
+    "text": "Trompetă",
+    "points": 15
+   },
+   {
+    "text": "Pian",
+    "points": 13
+   },
+   {
+    "text": "Fluier",
+    "points": 10
+   },
+   {
+    "text": "Chitară",
+    "points": 9
+   },
+   {
+    "text": "Trombon",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "question": "Completează: «Am moștenit de la bunica un dulap foarte frumos din lemn de...»",
+  "answers": [
+   {
+    "text": "Nuc",
+    "points": 30
+   },
+   {
+    "text": "Fag",
+    "points": 25
+   },
+   {
+    "text": "Stejar",
+    "points": 13
+   },
+   {
+    "text": "Brad",
+    "points": 11
+   },
+   {
+    "text": "Cireș",
+    "points": 9
+   },
+   {
+    "text": "Mahon",
+    "points": 4
+   },
+   {
+    "text": "Pin",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "question": "Ce fruct recunoști și cu ochii închiși, doar dacă îl atingi?",
+  "answers": [
+   {
+    "text": "Măr",
+    "points": 26
+   },
+   {
+    "text": "Banană",
+    "points": 17
+   },
+   {
+    "text": "Pară",
+    "points": 12
+   },
+   {
+    "text": "Pepene",
+    "points": 9
+   },
+   {
+    "text": "Nucă",
+    "points": 8
+   },
+   {
+    "text": "Căpșună",
+    "points": 7
+   },
+   {
+    "text": "Piersică",
+    "points": 7
+   },
+   {
+    "text": "Kiwi",
+    "points": 6
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "question": "În afară de iepure, ce animal mai are urechile mari?",
+  "answers": [
+   {
+    "text": "Măgar",
+    "points": 45
+   },
+   {
+    "text": "Elefant",
+    "points": 22
+   },
+   {
+    "text": "Câine",
+    "points": 11
+   },
+   {
+    "text": "Cangur",
+    "points": 8
+   },
+   {
+    "text": "Vulpe",
+    "points": 7
+   },
+   {
+    "text": "Hamster",
+    "points": 3
+   },
+   {
+    "text": "Girafă",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "question": "Ce animal te sperie dacă te fixează cu privirea?",
+  "answers": [
+   {
+    "text": "Leu",
+    "points": 31
+   },
+   {
+    "text": "Lup",
+    "points": 20
+   },
+   {
+    "text": "Tigru",
+    "points": 16
+   },
+   {
+    "text": "Șarpe",
+    "points": 13
+   },
+   {
+    "text": "Urs",
+    "points": 7
+   },
+   {
+    "text": "Câine",
+    "points": 6
+   },
+   {
+    "text": "Panteră",
+    "points": 4
+   },
+   {
+    "text": "Crocodil",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "question": "Ce se cultivă pe un ogor bine irigat?",
+  "answers": [
+   {
+    "text": "Porumb",
+    "points": 35
+   },
+   {
+    "text": "Grâu",
+    "points": 25
+   },
+   {
+    "text": "Orez",
+    "points": 12
+   },
+   {
+    "text": "Varză",
+    "points": 9
+   },
+   {
+    "text": "Roșii",
+    "points": 7
+   },
+   {
+    "text": "Cartofi",
+    "points": 5
+   },
+   {
+    "text": "Floarea soarelui",
+    "points": 4
+   },
+   {
+    "text": "Pepeni",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "question": "Ce fruct nu strângi în mână ca să nu îl storcești?",
+  "answers": [
+   {
+    "text": "Strugure",
+    "points": 24
+   },
+   {
+    "text": "Căpșună",
+    "points": 22
+   },
+   {
+    "text": "Banană",
+    "points": 12
+   },
+   {
+    "text": "Pară",
+    "points": 9
+   },
+   {
+    "text": "Piersică",
+    "points": 9
+   },
+   {
+    "text": "Zmeură",
+    "points": 7
+   },
+   {
+    "text": "Cireașă",
+    "points": 7
+   },
+   {
+    "text": "Prună",
+    "points": 6
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "question": "Ce vehicul există și în variantă de jucărie?",
+  "answers": [
+   {
+    "text": "Mașină",
+    "points": 38
+   },
+   {
+    "text": "Tren",
+    "points": 22
+   },
+   {
+    "text": "Trotinetă",
+    "points": 12
+   },
+   {
+    "text": "Bicicletă",
+    "points": 9
+   },
+   {
+    "text": "Autobuz",
+    "points": 8
+   },
+   {
+    "text": "Avion",
+    "points": 5
+   },
+   {
+    "text": "Tractor",
+    "points": 4
+   },
+   {
+    "text": "Camion",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "question": "Ce are un camion în plus față de o căruță?",
+  "answers": [
+   {
+    "text": "Motor",
+    "points": 34
+   },
+   {
+    "text": "Mai multe roți",
+    "points": 16
+   },
+   {
+    "text": "Remorcă",
+    "points": 12
+   },
+   {
+    "text": "Volan",
+    "points": 11
+   },
+   {
+    "text": "Cabină",
+    "points": 10
+   },
+   {
+    "text": "Claxon",
+    "points": 6
+   },
+   {
+    "text": "Viteză",
+    "points": 3
+   },
+   {
+    "text": "Faruri",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "question": "Ce îl obligă mama pe copil să poarte iarna, la săniuș?",
+  "answers": [
+   {
+    "text": "Căciulă",
+    "points": 23
+   },
+   {
+    "text": "Fular",
+    "points": 22
+   },
+   {
+    "text": "Mănuși",
+    "points": 20
+   },
+   {
+    "text": "Pulover",
+    "points": 14
+   },
+   {
+    "text": "Geacă",
+    "points": 9
+   },
+   {
+    "text": "Izmene",
+    "points": 7
+   },
+   {
+    "text": "Bocanci / Ghete",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "question": "În afară de pereți, ce mai are o casă?",
+  "answers": [
+   {
+    "text": "Geamuri",
+    "points": 28
+   },
+   {
+    "text": "Acoperiș",
+    "points": 22
+   },
+   {
+    "text": "Uși",
+    "points": 19
+   },
+   {
+    "text": "Tavan",
+    "points": 17
+   },
+   {
+    "text": "Pardoseală",
+    "points": 6
+   },
+   {
+    "text": "Mobilă",
+    "points": 5
+   },
+   {
+    "text": "Pod",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "question": "Când aerisești dimineața în casă, ce poți scăpa din greșeală pe geam?",
+  "answers": [
+   {
+    "text": "Cearșaf",
+    "points": 27
+   },
+   {
+    "text": "Pernă",
+    "points": 16
+   },
+   {
+    "text": "Lavetă",
+    "points": 13
+   },
+   {
+    "text": "Telecomandă",
+    "points": 11
+   },
+   {
+    "text": "Telefon",
+    "points": 10
+   },
+   {
+    "text": "Pătură",
+    "points": 7
+   },
+   {
+    "text": "Pijama",
+    "points": 4
+   },
+   {
+    "text": "Ochelari",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "question": "Completează: «Când locuiam cu părinții mei nu plăteam...»",
+  "answers": [
+   {
+    "text": "Întreținere",
+    "points": 36
+   },
+   {
+    "text": "Chirie",
+    "points": 30
+   },
+   {
+    "text": "Curent",
+    "points": 18
+   },
+   {
+    "text": "Mâncare",
+    "points": 6
+   },
+   {
+    "text": "Gaze",
+    "points": 3
+   },
+   {
+    "text": "Impozit",
+    "points": 3
+   },
+   {
+    "text": "Internet",
+    "points": 2
+   },
+   {
+    "text": "Nimic",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "question": "În afară de fotbal, ce se mai poate juca pe iarbă?",
+  "answers": [
+   {
+    "text": "Tenis",
+    "points": 25
+   },
+   {
+    "text": "Golf",
+    "points": 19
+   },
+   {
+    "text": "Volei",
+    "points": 16
+   },
+   {
+    "text": "Oină",
+    "points": 15
+   },
+   {
+    "text": "Cricket",
+    "points": 11
+   },
+   {
+    "text": "Rugby",
+    "points": 10
+   },
+   {
+    "text": "Badminton",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "question": "Ce închiriezi la mare?",
+  "answers": [
+   {
+    "text": "Șezlong",
+    "points": 40
+   },
+   {
+    "text": "Barcă",
+    "points": 22
+   },
+   {
+    "text": "Cameră",
+    "points": 16
+   },
+   {
+    "text": "Jet Ski",
+    "points": 8
+   },
+   {
+    "text": "Hidrobicicletă",
+    "points": 7
+   },
+   {
+    "text": "Saltea",
+    "points": 4
+   },
+   {
+    "text": "Umbrelă",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "question": "În afară de cartofi, ce legumă mai poate fi folosită ca garnitură?",
+  "answers": [
+   {
+    "text": "Morcov",
+    "points": 29
+   },
+   {
+    "text": "Orez",
+    "points": 23
+   },
+   {
+    "text": "Mazăre",
+    "points": 15
+   },
+   {
+    "text": "Varză",
+    "points": 12
+   },
+   {
+    "text": "Fasole",
+    "points": 10
+   },
+   {
+    "text": "Broccoli",
+    "points": 5
+   },
+   {
+    "text": "Dovlecel",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "question": "Ce culoare de mașină este nevoit un bărbat să aleagă pentru că așa își dorește fiica lui?",
+  "answers": [
+   {
+    "text": "Roșu",
+    "points": 51
+   },
+   {
+    "text": "Albastru",
+    "points": 13
+   },
+   {
+    "text": "Alb",
+    "points": 12
+   },
+   {
+    "text": "Gri / Argintiu",
+    "points": 8
+   },
+   {
+    "text": "Roz",
+    "points": 4
+   },
+   {
+    "text": "Galben",
+    "points": 4
+   },
+   {
+    "text": "Verde",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "question": "Ce sport practici purtând ceva pe cap?",
+  "answers": [
+   {
+    "text": "Hochei",
+    "points": 21
+   },
+   {
+    "text": "Înot",
+    "points": 20
+   },
+   {
+    "text": "Ciclism",
+    "points": 16
+   },
+   {
+    "text": "Polo",
+    "points": 12
+   },
+   {
+    "text": "Box",
+    "points": 8
+   },
+   {
+    "text": "Schi",
+    "points": 7
+   },
+   {
+    "text": "Rugby",
+    "points": 7
+   },
+   {
+    "text": "Scrimă",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "question": "Ce culoare poate avea un glob de Crăciun?",
+  "answers": [
+   {
+    "text": "Roșu",
+    "points": 23
+   },
+   {
+    "text": "Argintiu",
+    "points": 19
+   },
+   {
+    "text": "Albastru",
+    "points": 17
+   },
+   {
+    "text": "Verde",
+    "points": 13
+   },
+   {
+    "text": "Auriu",
+    "points": 12
+   },
+   {
+    "text": "Galben",
+    "points": 10
+   },
+   {
+    "text": "Alb",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "question": "Cu ce mănânci chiftelele?",
+  "answers": [
+   {
+    "text": "Muștar",
+    "points": 26
+   },
+   {
+    "text": "Sos / Marinate",
+    "points": 21
+   },
+   {
+    "text": "Furculiță",
+    "points": 16
+   },
+   {
+    "text": "Pâine",
+    "points": 12
+   },
+   {
+    "text": "Mână",
+    "points": 10
+   },
+   {
+    "text": "Piure",
+    "points": 8
+   },
+   {
+    "text": "Mujdei",
+    "points": 5
+   },
+   {
+    "text": "Salată",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "question": "Ce fel de mâncare trebuie ținută mult la cuptor?",
+  "answers": [
+   {
+    "text": "Friptură",
+    "points": 28
+   },
+   {
+    "text": "Musaca",
+    "points": 22
+   },
+   {
+    "text": "Varză a la Cluj",
+    "points": 12
+   },
+   {
+    "text": "Sarmale",
+    "points": 10
+   },
+   {
+    "text": "Plăcintă",
+    "points": 6
+   },
+   {
+    "text": "Cartofi copți",
+    "points": 4
+   },
+   {
+    "text": "Pâine",
+    "points": 3
+   },
+   {
+    "text": "Cozonac",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "question": "Ce se poate vărsa în bagajul cu care pleci în vacanță?",
+  "answers": [
+   {
+    "text": "Apă",
+    "points": 30
+   },
+   {
+    "text": "Cafea",
+    "points": 20
+   },
+   {
+    "text": "Șampon",
+    "points": 16
+   },
+   {
+    "text": "Suc",
+    "points": 12
+   },
+   {
+    "text": "Vin",
+    "points": 7
+   },
+   {
+    "text": "Parfum",
+    "points": 6
+   },
+   {
+    "text": "Cremă",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "question": "Cu ce nu te încalți când ai de condus un drum lung?",
+  "answers": [
+   {
+    "text": "Pantofi cu toc",
+    "points": 43
+   },
+   {
+    "text": "Papuci / Șlapi",
+    "points": 18
+   },
+   {
+    "text": "Bocanci",
+    "points": 15
+   },
+   {
+    "text": "Cizme",
+    "points": 10
+   },
+   {
+    "text": "Sandale",
+    "points": 5
+   },
+   {
+    "text": "Ghete",
+    "points": 3
+   },
+   {
+    "text": "Saboți",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "question": "Completează versul «Ia-ți, mireasă, ziua bună...»",
+  "answers": [
+   {
+    "text": "Mamă",
+    "points": 38
+   },
+   {
+    "text": "Tată",
+    "points": 27
+   },
+   {
+    "text": "Frați",
+    "points": 12
+   },
+   {
+    "text": "Surori",
+    "points": 11
+   },
+   {
+    "text": "Grădina cu flori",
+    "points": 5
+   },
+   {
+    "text": "Bunici",
+    "points": 4
+   },
+   {
+    "text": "Casa părintească",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "question": "La ce eveniment pe care îl organizezi acasă, în curte, poți avea invitați nepoftiți?",
+  "answers": [
+   {
+    "text": "Nuntă",
+    "points": 39
+   },
+   {
+    "text": "Aniversare",
+    "points": 31
+   },
+   {
+    "text": "Onomastică",
+    "points": 11
+   },
+   {
+    "text": "Botez",
+    "points": 8
+   },
+   {
+    "text": "Parastas / Pomană",
+    "points": 6
+   },
+   {
+    "text": "Revelion",
+    "points": 3
+   },
+   {
+    "text": "Grătar",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "question": "La ce obiect te gândești când îți este foame?",
+  "answers": [
+   {
+    "text": "Farfurie",
+    "points": 23
+   },
+   {
+    "text": "Lingură",
+    "points": 13
+   },
+   {
+    "text": "Frigider",
+    "points": 11
+   },
+   {
+    "text": "Masă",
+    "points": 10
+   },
+   {
+    "text": "Aragaz",
+    "points": 8
+   },
+   {
+    "text": "Cuțit",
+    "points": 7
+   },
+   {
+    "text": "Furculiță",
+    "points": 7
+   },
+   {
+    "text": "Grătar",
+    "points": 6
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "question": "Ce culoare este considerată închisă?",
+  "answers": [
+   {
+    "text": "Negru",
+    "points": 39
+   },
+   {
+    "text": "Maro",
+    "points": 24
+   },
+   {
+    "text": "Bleumarin",
+    "points": 15
+   },
+   {
+    "text": "Mov",
+    "points": 13
+   },
+   {
+    "text": "Gri",
+    "points": 5
+   },
+   {
+    "text": "Grena",
+    "points": 2
+   },
+   {
+    "text": "Verde",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "question": "Ce poți să închiriezi la munte?",
+  "answers": [
+   {
+    "text": "Schiuri",
+    "points": 34
+   },
+   {
+    "text": "Cameră / Cabană",
+    "points": 30
+   },
+   {
+    "text": "Sanie",
+    "points": 18
+   },
+   {
+    "text": "Snowboard",
+    "points": 10
+   },
+   {
+    "text": "Patine",
+    "points": 4
+   },
+   {
+    "text": "Clăpari",
+    "points": 2
+   },
+   {
+    "text": "ATV",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "question": "Numește o piesă de mobilier.",
+  "answers": [
+   {
+    "text": "Șifonier",
+    "points": 18
+   },
+   {
+    "text": "Dulap",
+    "points": 15
+   },
+   {
+    "text": "Masă",
+    "points": 14
+   },
+   {
+    "text": "Servantă",
+    "points": 12
+   },
+   {
+    "text": "Scaun",
+    "points": 11
+   },
+   {
+    "text": "Fotoliu",
+    "points": 10
+   },
+   {
+    "text": "Pat",
+    "points": 9
+   },
+   {
+    "text": "Comodă",
+    "points": 7
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "question": "Ce culoare poate avea un jeleu?",
+  "answers": [
+   {
+    "text": "Roșu",
+    "points": 27
+   },
+   {
+    "text": "Galben",
+    "points": 21
+   },
+   {
+    "text": "Roz",
+    "points": 20
+   },
+   {
+    "text": "Verde",
+    "points": 16
+   },
+   {
+    "text": "Portocaliu",
+    "points": 11
+   },
+   {
+    "text": "Mov",
+    "points": 2
+   },
+   {
+    "text": "Maro",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "question": "În afară de case, ce altă clădire mai vezi când mergi la țară?",
+  "answers": [
+   {
+    "text": "Biserică",
+    "points": 29
+   },
+   {
+    "text": "Primărie",
+    "points": 21
+   },
+   {
+    "text": "Școală",
+    "points": 17
+   },
+   {
+    "text": "Dispensar",
+    "points": 11
+   },
+   {
+    "text": "Grajd",
+    "points": 10
+   },
+   {
+    "text": "Cămin cultural",
+    "points": 4
+   },
+   {
+    "text": "Farmacie",
+    "points": 2
+   },
+   {
+    "text": "Bufet",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "question": "În ce încăpere din casa fiului ar pune soacra un tablou cu portretul ei?",
+  "answers": [
+   {
+    "text": "Dormitorul matrimonial",
+    "points": 47
+   },
+   {
+    "text": "Sufragerie",
+    "points": 34
+   },
+   {
+    "text": "Bucătărie",
+    "points": 5
+   },
+   {
+    "text": "Baie",
+    "points": 4
+   },
+   {
+    "text": "Hol",
+    "points": 3
+   },
+   {
+    "text": "Camera copiilor",
+    "points": 3
+   },
+   {
+    "text": "Camera ei",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "question": "În ce sport nu ai nevoie de mult echipament?",
+  "answers": [
+   {
+    "text": "Înot",
+    "points": 39
+   },
+   {
+    "text": "Tenis",
+    "points": 18
+   },
+   {
+    "text": "Polo",
+    "points": 12
+   },
+   {
+    "text": "Șah",
+    "points": 9
+   },
+   {
+    "text": "Volei",
+    "points": 8
+   },
+   {
+    "text": "Fotbal",
+    "points": 6
+   },
+   {
+    "text": "Gimnastică",
+    "points": 3
+   },
+   {
+    "text": "Atletism",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "question": "Ce aparat electrocasnic folosește soția mai mult decât soțul?",
+  "answers": [
+   {
+    "text": "Mixer",
+    "points": 22
+   },
+   {
+    "text": "Aspirator",
+    "points": 16
+   },
+   {
+    "text": "Robot de bucătărie",
+    "points": 12
+   },
+   {
+    "text": "Blender",
+    "points": 10
+   },
+   {
+    "text": "Uscător de păr",
+    "points": 10
+   },
+   {
+    "text": "Fier de călcat",
+    "points": 8
+   },
+   {
+    "text": "Cuptor",
+    "points": 6
+   },
+   {
+    "text": "Mașină de spălat",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "question": "Fără ce nu ieși niciodată din casă? (100 de bărbați)",
+  "answers": [
+   {
+    "text": "Haine",
+    "points": 30
+   },
+   {
+    "text": "Telefon",
+    "points": 15
+   },
+   {
+    "text": "Chei",
+    "points": 13
+   },
+   {
+    "text": "Încălțăminte",
+    "points": 13
+   },
+   {
+    "text": "Cafea",
+    "points": 11
+   },
+   {
+    "text": "Portofel",
+    "points": 3
+   },
+   {
+    "text": "Acte",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "question": "La ce materie nu primești de obicei teme? (100 de copii)",
+  "answers": [
+   {
+    "text": "Sport",
+    "points": 24
+   },
+   {
+    "text": "Muzică",
+    "points": 20
+   },
+   {
+    "text": "Desen",
+    "points": 16
+   },
+   {
+    "text": "Latină",
+    "points": 15
+   },
+   {
+    "text": "Religie",
+    "points": 13
+   },
+   {
+    "text": "TIC",
+    "points": 9
+   },
+   {
+    "text": "Dirigenție",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "question": "Ce obiecte cu artistul lui preferat colecționează un adolescent?",
+  "answers": [
+   {
+    "text": "Afișe",
+    "points": 31
+   },
+   {
+    "text": "Tricouri",
+    "points": 18
+   },
+   {
+    "text": "CD-uri / Discuri",
+    "points": 17
+   },
+   {
+    "text": "Fotografii",
+    "points": 15
+   },
+   {
+    "text": "Șepci",
+    "points": 7
+   },
+   {
+    "text": "Insigne",
+    "points": 6
+   },
+   {
+    "text": "Reviste",
+    "points": 4
+   },
+   {
+    "text": "Bilete de la concerte",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "question": "De ce are nevoie un peștișor de acvariu ca să se simtă în largul mării?",
+  "answers": [
+   {
+    "text": "Vegetație",
+    "points": 33
+   },
+   {
+    "text": "Apă",
+    "points": 26
+   },
+   {
+    "text": "Spațiu",
+    "points": 12
+   },
+   {
+    "text": "Nisip",
+    "points": 10
+   },
+   {
+    "text": "Scoici",
+    "points": 6
+   },
+   {
+    "text": "Mâncare",
+    "points": 4
+   },
+   {
+    "text": "Pietre",
+    "points": 4
+   },
+   {
+    "text": "Alți pești",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "question": "În ce pui vin?",
+  "answers": [
+   {
+    "text": "Pahar",
+    "points": 25
+   },
+   {
+    "text": "Carafă",
+    "points": 18
+   },
+   {
+    "text": "Friptură",
+    "points": 16
+   },
+   {
+    "text": "Damigeană",
+    "points": 15
+   },
+   {
+    "text": "Sticlă",
+    "points": 14
+   },
+   {
+    "text": "Butoi",
+    "points": 5
+   },
+   {
+    "text": "Cană",
+    "points": 4
+   },
+   {
+    "text": "Bidon",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "question": "Ce își bagă oamenii în urechi?",
+  "answers": [
+   {
+    "text": "Vată",
+    "points": 25
+   },
+   {
+    "text": "Căști",
+    "points": 23
+   },
+   {
+    "text": "Dopuri",
+    "points": 21
+   },
+   {
+    "text": "Bețișoare",
+    "points": 12
+   },
+   {
+    "text": "Cercei",
+    "points": 10
+   },
+   {
+    "text": "Degetul",
+    "points": 5
+   },
+   {
+    "text": "Picături",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "question": "Ce fruct este la fel de mare cât o minge de tenis?",
+  "answers": [
+   {
+    "text": "Măr",
+    "points": 32
+   },
+   {
+    "text": "Portocală",
+    "points": 21
+   },
+   {
+    "text": "Mandarină",
+    "points": 12
+   },
+   {
+    "text": "Kiwi",
+    "points": 6
+   },
+   {
+    "text": "Caisă",
+    "points": 6
+   },
+   {
+    "text": "Piersică",
+    "points": 6
+   },
+   {
+    "text": "Lămâie",
+    "points": 5
+   },
+   {
+    "text": "Mango",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "question": "Unde găsești multă verdeață?",
+  "answers": [
+   {
+    "text": "Parc",
+    "points": 32
+   },
+   {
+    "text": "Pădure",
+    "points": 22
+   },
+   {
+    "text": "Munte",
+    "points": 20
+   },
+   {
+    "text": "Pajiște / Pășune",
+    "points": 9
+   },
+   {
+    "text": "Câmp",
+    "points": 8
+   },
+   {
+    "text": "Grădină",
+    "points": 4
+   },
+   {
+    "text": "Piață",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "question": "Ce porți atât vara, cât și iarna?",
+  "answers": [
+   {
+    "text": "Lenjerie intimă",
+    "points": 25
+   },
+   {
+    "text": "Șosete / Ciorapi",
+    "points": 22
+   },
+   {
+    "text": "Tricou",
+    "points": 15
+   },
+   {
+    "text": "Pantaloni",
+    "points": 14
+   },
+   {
+    "text": "Maiou",
+    "points": 10
+   },
+   {
+    "text": "Cămașă",
+    "points": 7
+   },
+   {
+    "text": "Pantofi sport",
+    "points": 6
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "question": "Când iese în oraș cu prietenele ei, ce împrumută o adolescentă de la mama ei?",
+  "answers": [
+   {
+    "text": "Farduri / Ruj",
+    "points": 33
+   },
+   {
+    "text": "Haine",
+    "points": 29
+   },
+   {
+    "text": "Pantofi",
+    "points": 11
+   },
+   {
+    "text": "Geantă",
+    "points": 7
+   },
+   {
+    "text": "Eșarfă",
+    "points": 6
+   },
+   {
+    "text": "Bijuterii",
+    "points": 4
+   },
+   {
+    "text": "Parfum",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "question": "Ai o oală de sarmale. Ce îți mai trebuie ca să le mănânci oferindu-le respectul cuvenit?",
+  "answers": [
+   {
+    "text": "Smântână",
+    "points": 26
+   },
+   {
+    "text": "Tacâmuri",
+    "points": 25
+   },
+   {
+    "text": "Mămăligă",
+    "points": 16
+   },
+   {
+    "text": "Ardei iute",
+    "points": 12
+   },
+   {
+    "text": "Poftă",
+    "points": 7
+   },
+   {
+    "text": "Farfurie",
+    "points": 6
+   },
+   {
+    "text": "Pâine",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "question": "Ce avea pe vremuri o fată în lada de zestre?",
+  "answers": [
+   {
+    "text": "Haine",
+    "points": 29
+   },
+   {
+    "text": "Perne",
+    "points": 17
+   },
+   {
+    "text": "Plapumă / Pătură",
+    "points": 16
+   },
+   {
+    "text": "Cearșafuri",
+    "points": 14
+   },
+   {
+    "text": "Bijuterii",
+    "points": 8
+   },
+   {
+    "text": "Covor / Carpetă",
+    "points": 7
+   },
+   {
+    "text": "Bani",
+    "points": 6
+   },
+   {
+    "text": "Încălțări",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "question": "Cu ce se îmbracă o femeie pentru o noapte în club?",
+  "answers": [
+   {
+    "text": "Rochie",
+    "points": 43
+   },
+   {
+    "text": "Fustă",
+    "points": 24
+   },
+   {
+    "text": "Blugi",
+    "points": 12
+   },
+   {
+    "text": "Colanți",
+    "points": 6
+   },
+   {
+    "text": "Pantaloni scurți",
+    "points": 5
+   },
+   {
+    "text": "Dres cu model",
+    "points": 3
+   },
+   {
+    "text": "Decolteu",
+    "points": 2
+   },
+   {
+    "text": "Tricou",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "question": "În ce ar fi ciudat să îi vezi îmbrăcați pe angajații din biroul notarial?",
+  "answers": [
+   {
+    "text": "Trening",
+    "points": 28
+   },
+   {
+    "text": "Pantaloni scurți",
+    "points": 20
+   },
+   {
+    "text": "Costum de baie",
+    "points": 15
+   },
+   {
+    "text": "Pijama",
+    "points": 10
+   },
+   {
+    "text": "Halat",
+    "points": 5
+   },
+   {
+    "text": "Maiou",
+    "points": 5
+   },
+   {
+    "text": "Rochie de seară",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "question": "Ce faci dimineața, dar nu și seara?",
+  "answers": [
+   {
+    "text": "Beau cafea",
+    "points": 39
+   },
+   {
+    "text": "Mic-dejun",
+    "points": 20
+   },
+   {
+    "text": "Gimnastică",
+    "points": 18
+   },
+   {
+    "text": "Mă trezesc",
+    "points": 9
+   },
+   {
+    "text": "Mă machiez",
+    "points": 4
+   },
+   {
+    "text": "Mă duc la muncă",
+    "points": 4
+   },
+   {
+    "text": "Fac patul",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 127,
+  "question": "Când îți cumperi o pisică, ce altceva trebuie să mai cumperi?",
+  "answers": [
+   {
+    "text": "Nisip",
+    "points": 27
+   },
+   {
+    "text": "Mâncare",
+    "points": 26
+   },
+   {
+    "text": "Litieră",
+    "points": 17
+   },
+   {
+    "text": "Zgardă",
+    "points": 10
+   },
+   {
+    "text": "Coș",
+    "points": 6
+   },
+   {
+    "text": "Jucării",
+    "points": 6
+   },
+   {
+    "text": "Castron",
+    "points": 5
+   },
+   {
+    "text": "Cușcă",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "question": "Unde stau oamenii mult în picioare?",
+  "answers": [
+   {
+    "text": "La coadă",
+    "points": 31
+   },
+   {
+    "text": "La muncă",
+    "points": 23
+   },
+   {
+    "text": "În mijloacele de transport",
+    "points": 22
+   },
+   {
+    "text": "În stație",
+    "points": 9
+   },
+   {
+    "text": "La biserică",
+    "points": 7
+   },
+   {
+    "text": "La bancă",
+    "points": 3
+   },
+   {
+    "text": "La doctor",
+    "points": 3
+   },
+   {
+    "text": "În bucătărie",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "question": "Ce gen muzical auzi vara pe plajă?",
+  "answers": [
+   {
+    "text": "Disco / Dance",
+    "points": 33
+   },
+   {
+    "text": "Manele",
+    "points": 30
+   },
+   {
+    "text": "Rock",
+    "points": 12
+   },
+   {
+    "text": "Ușoară",
+    "points": 9
+   },
+   {
+    "text": "House",
+    "points": 6
+   },
+   {
+    "text": "Latino",
+    "points": 6
+   },
+   {
+    "text": "Rap / Hip Hop",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "question": "În afară de matematică și română, ce materie mai are un elev de gimnaziu măcar de două ori pe săptămână?",
+  "answers": [
+   {
+    "text": "Engleză",
+    "points": 26
+   },
+   {
+    "text": "Sport",
+    "points": 21
+   },
+   {
+    "text": "Fizică",
+    "points": 18
+   },
+   {
+    "text": "Istorie",
+    "points": 14
+   },
+   {
+    "text": "Biologie",
+    "points": 9
+   },
+   {
+    "text": "Chimie",
+    "points": 7
+   },
+   {
+    "text": "Geografie",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "question": "Completează: «Când nu avem fotbal, ne uităm la un meci de...»",
+  "answers": [
+   {
+    "text": "Tenis",
+    "points": 29
+   },
+   {
+    "text": "Handbal",
+    "points": 22
+   },
+   {
+    "text": "Box",
+    "points": 21
+   },
+   {
+    "text": "Baschet",
+    "points": 12
+   },
+   {
+    "text": "Hochei",
+    "points": 7
+   },
+   {
+    "text": "Volei",
+    "points": 5
+   },
+   {
+    "text": "Rugby",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "question": "A ce floare miroși după ce te dai cu cremă de corp?",
+  "answers": [
+   {
+    "text": "Trandafir",
+    "points": 23
+   },
+   {
+    "text": "Gălbenele",
+    "points": 15
+   },
+   {
+    "text": "Liliac",
+    "points": 14
+   },
+   {
+    "text": "Crin",
+    "points": 11
+   },
+   {
+    "text": "Iasomie",
+    "points": 5
+   },
+   {
+    "text": "Levănțică",
+    "points": 5
+   },
+   {
+    "text": "Zambilă",
+    "points": 4
+   },
+   {
+    "text": "Magnolie",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "question": "În ce lună a anului te poți da cu bicicleta?",
+  "answers": [
+   {
+    "text": "Iulie",
+    "points": 24
+   },
+   {
+    "text": "August",
+    "points": 20
+   },
+   {
+    "text": "Septembrie",
+    "points": 18
+   },
+   {
+    "text": "Iunie",
+    "points": 17
+   },
+   {
+    "text": "Mai",
+    "points": 11
+   },
+   {
+    "text": "Aprilie",
+    "points": 6
+   },
+   {
+    "text": "Octombrie",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 134,
+  "question": "Ce culoare au lalelele?",
+  "answers": [
+   {
+    "text": "Roșu",
+    "points": 35
+   },
+   {
+    "text": "Galben",
+    "points": 33
+   },
+   {
+    "text": "Alb",
+    "points": 11
+   },
+   {
+    "text": "Mov",
+    "points": 10
+   },
+   {
+    "text": "Negru",
+    "points": 4
+   },
+   {
+    "text": "Roz",
+    "points": 3
+   },
+   {
+    "text": "Albastru",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "question": "Completează: «Orice salată devine mai bună dacă adaugi măcar...»",
+  "answers": [
+   {
+    "text": "Oțet",
+    "points": 37
+   },
+   {
+    "text": "Ulei",
+    "points": 24
+   },
+   {
+    "text": "Sare",
+    "points": 17
+   },
+   {
+    "text": "Maioneză",
+    "points": 11
+   },
+   {
+    "text": "Lămâie",
+    "points": 6
+   },
+   {
+    "text": "Piper",
+    "points": 3
+   },
+   {
+    "text": "Oregano",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 136,
+  "question": "Ce se vinde la magazinul de suveniruri din aeroport?",
+  "answers": [
+   {
+    "text": "Suveniruri",
+    "points": 33
+   },
+   {
+    "text": "Parfum",
+    "points": 25
+   },
+   {
+    "text": "Băuturi",
+    "points": 11
+   },
+   {
+    "text": "Bijuterii",
+    "points": 10
+   },
+   {
+    "text": "Dulciuri",
+    "points": 8
+   },
+   {
+    "text": "Machete de avion",
+    "points": 3
+   },
+   {
+    "text": "Geamantan",
+    "points": 3
+   },
+   {
+    "text": "Jucării",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 137,
+  "question": "Ce face orice bebeluș?",
+  "answers": [
+   {
+    "text": "Plânge",
+    "points": 52
+   },
+   {
+    "text": "Doarme",
+    "points": 14
+   },
+   {
+    "text": "Suge",
+    "points": 12
+   },
+   {
+    "text": "Se joacă",
+    "points": 8
+   },
+   {
+    "text": "Gângurește",
+    "points": 6
+   },
+   {
+    "text": "Face pe el",
+    "points": 4
+   },
+   {
+    "text": "Râgâie",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 138,
+  "question": "Când speli vasele, ce nu poți sparge?",
+  "answers": [
+   {
+    "text": "Lingura",
+    "points": 24
+   },
+   {
+    "text": "Cratița / Oala",
+    "points": 21
+   },
+   {
+    "text": "Furculița",
+    "points": 18
+   },
+   {
+    "text": "Polonicul",
+    "points": 14
+   },
+   {
+    "text": "Cuțitul",
+    "points": 10
+   },
+   {
+    "text": "Tocătorul",
+    "points": 8
+   },
+   {
+    "text": "Ibricul",
+    "points": 3
+   },
+   {
+    "text": "Tigaia",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 139,
+  "question": "Ce vezi vara pe terasă?",
+  "answers": [
+   {
+    "text": "Flori",
+    "points": 23
+   },
+   {
+    "text": "Umbrele",
+    "points": 20
+   },
+   {
+    "text": "Oameni",
+    "points": 17
+   },
+   {
+    "text": "Mese",
+    "points": 14
+   },
+   {
+    "text": "Scaune",
+    "points": 12
+   },
+   {
+    "text": "Bere",
+    "points": 10
+   },
+   {
+    "text": "Păsări",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 140,
+  "question": "Completează: «Nu știu ce să-i mai cumpăr soției, că acum vine ziua ei și în fiecare an i-am tot luat...»",
+  "answers": [
+   {
+    "text": "Flori",
+    "points": 46
+   },
+   {
+    "text": "Parfum",
+    "points": 15
+   },
+   {
+    "text": "Bijuterii",
+    "points": 15
+   },
+   {
+    "text": "Lenjerie intimă",
+    "points": 5
+   },
+   {
+    "text": "Tort / Prăjituri",
+    "points": 4
+   },
+   {
+    "text": "Haine",
+    "points": 3
+   },
+   {
+    "text": "Ustensile de bucătărie",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 141,
+  "question": "Ce vă trimit bunicii de la țară, spunându-vă că este mai natural decât în comerț?",
+  "answers": [
+   {
+    "text": "Lapte",
+    "points": 27
+   },
+   {
+    "text": "Brânză",
+    "points": 17
+   },
+   {
+    "text": "Vin",
+    "points": 15
+   },
+   {
+    "text": "Roșii",
+    "points": 12
+   },
+   {
+    "text": "Ouă",
+    "points": 8
+   },
+   {
+    "text": "Carne",
+    "points": 5
+   },
+   {
+    "text": "Cartofi",
+    "points": 3
+   },
+   {
+    "text": "Țuică",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 142,
+  "question": "Ce este în bucătărie, alb și nu se mișcă?",
+  "answers": [
+   {
+    "text": "Frigider",
+    "points": 27
+   },
+   {
+    "text": "Aragaz",
+    "points": 22
+   },
+   {
+    "text": "Perete",
+    "points": 15
+   },
+   {
+    "text": "Faianță",
+    "points": 15
+   },
+   {
+    "text": "Mobilă",
+    "points": 11
+   },
+   {
+    "text": "Tavan",
+    "points": 4
+   },
+   {
+    "text": "Mașină de spălat",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 143,
+  "question": "Completează: «Aș bea un sirop de...»",
+  "answers": [
+   {
+    "text": "Vișine",
+    "points": 29
+   },
+   {
+    "text": "Căpșune",
+    "points": 16
+   },
+   {
+    "text": "Zmeură",
+    "points": 15
+   },
+   {
+    "text": "Coacăze",
+    "points": 6
+   },
+   {
+    "text": "Lămâie",
+    "points": 6
+   },
+   {
+    "text": "Cireșe",
+    "points": 6
+   },
+   {
+    "text": "Portocale",
+    "points": 5
+   },
+   {
+    "text": "Mure",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 144,
+  "question": "Completează: «Am poftă de acadea cu aromă de...»",
+  "answers": [
+   {
+    "text": "Căpșună",
+    "points": 31
+   },
+   {
+    "text": "Portocală",
+    "points": 13
+   },
+   {
+    "text": "Mentă",
+    "points": 11
+   },
+   {
+    "text": "Zmeură",
+    "points": 10
+   },
+   {
+    "text": "Lămâie",
+    "points": 8
+   },
+   {
+    "text": "Vanilie",
+    "points": 7
+   },
+   {
+    "text": "Cola",
+    "points": 5
+   },
+   {
+    "text": "Banană",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 145,
+  "question": "Ce pasăre poți vedea într-un parc?",
+  "answers": [
+   {
+    "text": "Porumbel",
+    "points": 32
+   },
+   {
+    "text": "Cioară",
+    "points": 19
+   },
+   {
+    "text": "Vrabie",
+    "points": 16
+   },
+   {
+    "text": "Păun",
+    "points": 11
+   },
+   {
+    "text": "Rață",
+    "points": 10
+   },
+   {
+    "text": "Lebădă",
+    "points": 9
+   },
+   {
+    "text": "Ciocănitoare",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 146,
+  "question": "Ce articol vestimentar poți oferi cadou într-o pungă mică?",
+  "answers": [
+   {
+    "text": "Lenjerie intimă",
+    "points": 28
+   },
+   {
+    "text": "Eșarfă",
+    "points": 23
+   },
+   {
+    "text": "Ciorapi",
+    "points": 13
+   },
+   {
+    "text": "Mănuși",
+    "points": 9
+   },
+   {
+    "text": "Bluză",
+    "points": 7
+   },
+   {
+    "text": "Cravată",
+    "points": 6
+   },
+   {
+    "text": "Fular",
+    "points": 5
+   },
+   {
+    "text": "Tricou",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 147,
+  "question": "Cui mulțumesc actorii din filme când primesc un premiu?",
+  "answers": [
+   {
+    "text": "Regizorului",
+    "points": 34
+   },
+   {
+    "text": "Publicului",
+    "points": 24
+   },
+   {
+    "text": "Familiei",
+    "points": 13
+   },
+   {
+    "text": "Juriului",
+    "points": 10
+   },
+   {
+    "text": "Divinității",
+    "points": 6
+   },
+   {
+    "text": "Prietenilor",
+    "points": 3
+   },
+   {
+    "text": "Scenaristului",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 148,
+  "question": "Cu cine mergi la mall când vrei să cumperi un cadou pentru soțul tău? (100 de femei)",
+  "answers": [
+   {
+    "text": "O prietenă",
+    "points": 38
+   },
+   {
+    "text": "Singură",
+    "points": 23
+   },
+   {
+    "text": "Copiii",
+    "points": 17
+   },
+   {
+    "text": "Mamă",
+    "points": 10
+   },
+   {
+    "text": "Soacră",
+    "points": 5
+   },
+   {
+    "text": "Soră",
+    "points": 3
+   },
+   {
+    "text": "Cumnată",
+    "points": 2
+   },
+   {
+    "text": "Soțul",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 149,
+  "question": "Ce culoare recunoaște un bărbat? (100 de bărbați)",
+  "answers": [
+   {
+    "text": "Roșu",
+    "points": 48
+   },
+   {
+    "text": "Albastru",
+    "points": 16
+   },
+   {
+    "text": "Negru",
+    "points": 10
+   },
+   {
+    "text": "Galben",
+    "points": 7
+   },
+   {
+    "text": "Verde",
+    "points": 6
+   },
+   {
+    "text": "Mov",
+    "points": 5
+   },
+   {
+    "text": "Roz",
+    "points": 4
+   },
+   {
+    "text": "Alb",
+    "points": 4
+   }
+  ]
+ },
+ {
+  "id": 150,
+  "question": "Ce produs de îngrijire poate avea aromă de vanilie?",
+  "answers": [
+   {
+    "text": "Cremă",
+    "points": 37
+   },
+   {
+    "text": "Gel de duș",
+    "points": 15
+   },
+   {
+    "text": "Lapte de corp",
+    "points": 15
+   },
+   {
+    "text": "Șampon",
+    "points": 10
+   },
+   {
+    "text": "Săpun",
+    "points": 9
+   },
+   {
+    "text": "Deodorant",
+    "points": 6
+   },
+   {
+    "text": "Parfum",
+    "points": 5
+   },
+   {
+    "text": "Balsam",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 151,
+  "question": "Ce obiect cumperi pentru că are scris pe el numele echipei preferate de fotbal?",
+  "answers": [
+   {
+    "text": "Tricou",
+    "points": 47
+   },
+   {
+    "text": "Fular",
+    "points": 25
+   },
+   {
+    "text": "Cană",
+    "points": 8
+   },
+   {
+    "text": "Șapcă",
+    "points": 6
+   },
+   {
+    "text": "Breloc",
+    "points": 5
+   },
+   {
+    "text": "Minge",
+    "points": 4
+   },
+   {
+    "text": "Trening",
+    "points": 3
+   },
+   {
+    "text": "Fanion",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 152,
+  "question": "Ce mobilier ai și acasă, dar și în camera de hotel în vacanță?",
+  "answers": [
+   {
+    "text": "Pat",
+    "points": 42
+   },
+   {
+    "text": "Șifonier / Dulap",
+    "points": 29
+   },
+   {
+    "text": "Noptieră",
+    "points": 9
+   },
+   {
+    "text": "Canapea",
+    "points": 7
+   },
+   {
+    "text": "Fotoliu",
+    "points": 6
+   },
+   {
+    "text": "Masă",
+    "points": 4
+   },
+   {
+    "text": "Scaun",
+    "points": 3
+   }
+  ]
+ },
+ {
+  "id": 153,
+  "question": "Ce pom poate fi atât de încărcat de fructe, încât crengile se apleacă până la pământ?",
+  "answers": [
+   {
+    "text": "Măr",
+    "points": 30
+   },
+   {
+    "text": "Prun",
+    "points": 20
+   },
+   {
+    "text": "Gutui",
+    "points": 13
+   },
+   {
+    "text": "Cireș",
+    "points": 11
+   },
+   {
+    "text": "Păr",
+    "points": 9
+   },
+   {
+    "text": "Corcoduș",
+    "points": 7
+   },
+   {
+    "text": "Cais",
+    "points": 5
+   },
+   {
+    "text": "Piersic",
+    "points": 5
+   }
+  ]
+ },
+ {
+  "id": 154,
+  "question": "Ce poate fi din stofă?",
+  "answers": [
+   {
+    "text": "Palton",
+    "points": 35
+   },
+   {
+    "text": "Pantaloni",
+    "points": 27
+   },
+   {
+    "text": "Fustă",
+    "points": 16
+   },
+   {
+    "text": "Sacou",
+    "points": 11
+   },
+   {
+    "text": "Rochie",
+    "points": 4
+   },
+   {
+    "text": "Vestă",
+    "points": 3
+   },
+   {
+    "text": "Canapea",
+    "points": 2
+   },
+   {
+    "text": "Pălărie",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 155,
+  "question": "Completează: «Trebuie să mă uit în oglindă când mă dau cu...»",
+  "answers": [
+   {
+    "text": "Ruj",
+    "points": 40
+   },
+   {
+    "text": "Rimel",
+    "points": 21
+   },
+   {
+    "text": "Fard",
+    "points": 15
+   },
+   {
+    "text": "Pudră",
+    "points": 8
+   },
+   {
+    "text": "Cremă",
+    "points": 7
+   },
+   {
+    "text": "Fond de ten",
+    "points": 5
+   },
+   {
+    "text": "Fixativ",
+    "points": 2
+   },
+   {
+    "text": "Gel",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 156,
+  "question": "Numește o băutură despre care se poate spune că e tare.",
+  "answers": [
+   {
+    "text": "Pălincă",
+    "points": 35
+   },
+   {
+    "text": "Votcă",
+    "points": 27
+   },
+   {
+    "text": "Țuică",
+    "points": 12
+   },
+   {
+    "text": "Whisky",
+    "points": 11
+   },
+   {
+    "text": "Coniac",
+    "points": 10
+   },
+   {
+    "text": "Rom",
+    "points": 3
+   },
+   {
+    "text": "Cafea",
+    "points": 2
+   }
+  ]
+ },
+ {
+  "id": 157,
+  "question": "Ce culoare are rochița cu care o fetiță ține neapărat să meargă la serbarea de la grădiniță?",
+  "answers": [
+   {
+    "text": "Roz",
+    "points": 43
+   },
+   {
+    "text": "Roșu",
+    "points": 22
+   },
+   {
+    "text": "Alb",
+    "points": 17
+   },
+   {
+    "text": "Albastru",
+    "points": 7
+   },
+   {
+    "text": "Verde",
+    "points": 5
+   },
+   {
+    "text": "Mov",
+    "points": 4
+   },
+   {
+    "text": "Portocaliu",
+    "points": 2
+   }
+  ]
+ }
+]
