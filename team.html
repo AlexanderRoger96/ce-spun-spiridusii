@@ -41,6 +41,11 @@ main{position:relative;flex:1;display:flex;flex-direction:column;align-items:cen
 .foot b{font-size:24px;margin-left:6px;color:#ffd21f}
 #flash{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity .25s}
 #flash.red{background:rgba(255,0,0,.45);opacity:1}#flash.gold{background:rgba(255,210,31,.45);opacity:1}
+#players{display:none;width:100%;max-width:360px;flex-direction:column;gap:10px}
+#players .lbl{font-weight:800;font-size:18px;color:#cfe5ff}
+#players textarea{padding:14px;border-radius:16px;border:4px solid #eef8ff;background:#0b2a7c;color:#fff;font:800 22px 'RC';resize:none;user-select:text;-webkit-user-select:text}
+#players button{padding:14px;border-radius:14px;border:4px solid #eef8ff;background:linear-gradient(180deg,#ffe066,#ff9500);color:#0a1440;font:900 20px 'RC';text-transform:uppercase}
+#podium{font-weight:900;font-size:24px;color:#ffd21f;min-height:28px}
 #join{display:none;flex-direction:column;gap:14px;width:100%;max-width:360px}
 #join h1{font-weight:900;font-size:34px;line-height:1;background:linear-gradient(180deg,#fff7b0,#ffd21f 40%,#ff8a00);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #7a1000)}
 #join input{padding:18px;border-radius:16px;border:4px solid #eef8ff;background:#0b2a7c;color:#fff;font:900 40px 'RC';text-align:center;letter-spacing:10px;text-transform:uppercase}
@@ -59,9 +64,15 @@ main{position:relative;flex:1;display:flex;flex-direction:column;align-items:cen
     <button style="background:linear-gradient(180deg,#4ff08d,#0e8a3c)" data-t="B">Intră la Echipa Verde</button>
   </div>
   <div id="status">Se conectează…</div>
+  <div id="players">
+    <div class="lbl">Jucătorii echipei (în ordinea de la pupitru)</div>
+    <textarea id="plIn" rows="4" placeholder="Ana&#10;Mihai&#10;Ioana"></textarea>
+    <button id="plSave">Salvează jucătorii</button>
+  </div>
   <button id="buzz" class="off">BUZZ</button>
   <div id="lives"></div>
   <div id="sub"></div>
+  <div id="podium"></div>
 </main>
 <div class="foot" id="foot"><span id="fA"></span><span id="fB"></span></div>
 <div id="flash"></div>
@@ -86,6 +97,7 @@ if (!C || (T !== 'A' && T !== 'B')) {
   const press = e => { e.preventDefault(); if (buzzBtn.classList.contains('off') || buzzBtn.classList.contains('won')) return; cl.send('buzz', {}); FEUD.vibrate(60); buzzBtn.classList.add('off'); };
   buzzBtn.addEventListener('touchstart', press, { passive: false });
   buzzBtn.addEventListener('mousedown', press);
+  $('#plSave').onclick = () => { cl.send('team', { name: 'setPlayers', players: $('#plIn').value }); FEUD.vibrate(30); $('#plSave').textContent = 'Salvat ✓'; setTimeout(() => $('#plSave').textContent = 'Salvează jucătorii', 1500); };
   function flash(c){ const f=$('#flash'); f.className=c; setTimeout(()=>f.className='',350); }
 
   function onState(st, ev){
@@ -96,7 +108,16 @@ if (!C || (T !== 'A' && T !== 'B')) {
     $('#fB').innerHTML = `${FEUD.esc(st.teams.B.name)}<b>${st.teams.B.score}</b>`;
     let status = '', sub = '', btn = 'off', label = 'BUZZ', lives = 0, lost = 0;
     const ph = st.phase;
-    if (ph==='lobby') { status = 'Ești conectat!'; sub = 'Așteptăm moderatorul să pornească jocul.'; }
+    if (ph==='lobby') { status = 'Ești conectat!'; sub = 'Scrieți jucătorii echipei, apoi așteptați moderatorul.'; }
+    else if (ph==='teamIntro') { status = 'Prezentarea echipelor'; sub = 'Uitați-vă la TV!'; }
+    else if (ph==='fmIntro' || ph==='fm') {
+      const f = st.fm, mine = f.team===T, pn = f.players[f.player];
+      if (!mine) { status = 'Banii rapizi'; sub = `Joacă ${st.teams[f.team].name}. Țineți pumnii!`; }
+      else if (ph==='fmIntro') { status = 'Banii rapizi!'; sub = `${f.players[0]} și ${f.players[1]} joacă pentru 200 de puncte. ${f.players[1]}, ieși din cameră până te cheamă moderatorul!`; }
+      else if (f.stage==='done') { status = f.total>=f.target ? 'Ați câștigat Banii rapizi! 🏆' : `${f.total} de puncte`; sub = f.total>=f.target ? `${f.total} de puncte!` : `Mai trebuiau ${f.target - f.total}.`; }
+      else if (f.stage==='reveal') { status = 'Să vedem ce au spus românii…'; sub = `Total: ${f.total} / ${f.target}`; }
+      else { status = `Răspunde ${pn}!`; sub = f.player===0 ? `${f.players[1]} nu trebuie să audă răspunsurile!` : 'Nu repeta răspunsurile primului jucător!'; }
+    }
     else if (ph==='intro') { status = `Runda ${st.roundIdx+1} din ${st.totalRounds}`; sub = (st.multiplier>1 ? FEUD.multLabel(st.multiplier)+' · ' : '') + 'Pregătiți-vă degetul pe buzzer!'; }
     else if (ph==='faceoff') {
       if (st.buzz.open) { status = 'Apasă când știi!'; btn = 'armed'; sub = 'Primul care apasă răspunde.'; }
@@ -126,6 +147,12 @@ if (!C || (T !== 'A' && T !== 'B')) {
       sub = `${me.score} — ${them.score}`;
     }
     $('#status').textContent = status; $('#sub').textContent = sub;
+    const pdn = st.podium && st.podium[T];
+    $('#podium').textContent = pdn && ['intro','faceoff'].includes(ph) ? `🎤 La pupitru: ${pdn}` : '';
+    const showPl = ph==='lobby';
+    $('#players').style.display = showPl ? 'flex' : 'none';
+    buzzBtn.style.display = showPl || ph==='fm' || ph==='fmIntro' || ph==='teamIntro' ? 'none' : '';
+    if (showPl && document.activeElement !== $('#plIn')) $('#plIn').value = me.players.join('\n');
     buzzBtn.className = btn; buzzBtn.textContent = label;
     const L = $('#lives');
     if (lives) { L.style.visibility='visible'; L.innerHTML = Array.from({length:lives},(_,i)=>`<div class="l ${i<lost?'lost':''} ${i===lost-1 && lost>prevStrikes?'just':''}"></div>`).join(''); }

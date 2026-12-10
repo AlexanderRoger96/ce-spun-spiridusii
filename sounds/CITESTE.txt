@@ -1,0 +1,25 @@
+Sunete proprii (opțional)
+=========================
+Jocul are sunete sintetizate. Dacă pui aici fișiere .mp3 cu numele de mai jos,
+TV-ul le folosește pe acestea în locul celor sintetizate (restul rămân sintetizate).
+
+ding.mp3      - răspuns dezvăluit
+strike.mp3    - X / greșit
+buzz.mp3      - cineva a apăsat buzzerul
+open.mp3      - buzzere deschise / confirmare
+intro.mp3     - începutul rundei / prezentarea echipelor
+award.mp3     - punctele merg la echipă
+steal.mp3     - începe furtul / jucătorul 2 la finală
+fanfare.mp3   - câștigătorul jocului / finala câștigată
+applause.mp3  - aplauze (buton regizor)
+drumroll.mp3  - tobe (buton regizor)
+suspense.mp3  - suspans (buton regizor)
+aww.mp3       - „Ooo…” dezamăgit (buton regizor / finală pierdută)
+wrong.mp3     - buzzer de greșeală (buton regizor)
+timeup.mp3    - a expirat timpul la Banii rapizi
+dup.mp3       - răspuns repetat la Banii rapizi
+zero.mp3      - răspuns cu 0 puncte la Banii rapizi
+fmIntro.mp3   - începutul finalei Banii rapizi
+light.mp3     - tabla se aprinde slot cu slot
+
+Sunete gratuite găsești pe pixabay.com/sound-effects (licență fără atribuire).

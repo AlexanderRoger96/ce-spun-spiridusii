@@ -56,6 +56,23 @@ summary{font-weight:700;color:#9fb3d1;font-size:15px}
 input{width:100%;padding:14px;border-radius:12px;border:2px solid #2a3a63;background:#16213b;color:#fff;font:700 18px 'Rubik';margin-bottom:10px}
 label{display:block;font-weight:700;font-size:14px;color:#9fb3d1;margin:6px 0}
 .muted{color:#9fb3d1;font-size:14px;line-height:1.4}
+textarea{width:100%;padding:12px 14px;border-radius:12px;border:2px solid #2a3a63;background:#16213b;color:#fff;font:600 17px 'Rubik';margin-bottom:10px;resize:vertical}
+.sfx{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
+.sfx button{padding:12px 6px;border-radius:12px;border:2px solid #2a5bd0;background:#0b2a7c;color:#fff;font:700 14px 'Rubik'}
+.sfx button:active{background:#1d5fd6}
+.plist{padding:12px 14px;border-radius:12px;margin-bottom:10px;background:#0b2a7c;line-height:1.5}.plist b{display:block;font-size:18px}
+.plist.A{border-left:6px solid var(--A)}.plist.B{border-left:6px solid var(--B)}
+.fmq{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:#0b2a7c;margin-bottom:8px;font-weight:700;font-size:15px}
+.fmq .n{color:var(--gold);font:20px 'Anton'}.fmq .t{flex:1}.fmq button{border:none;border-radius:10px;padding:8px 10px;background:#1d5fd6;color:#fff;font-size:16px}
+.fmTop{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.clock{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font:44px 'Anton';color:#0a1440;background:linear-gradient(180deg,#ffe066,#ff9500)}
+.tot{font:34px 'Anton';color:var(--gold);text-align:right}
+.prog{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.pg{padding:6px 10px;border-radius:10px;background:#16213b;border:2px solid #2a3a63;font-weight:700;font-size:13px}
+.pg.cur{border-color:var(--gold);color:var(--gold)}.pg.ok{background:#0f3320;border-color:#2fd36b}
+.ans.p1{border-style:dashed;opacity:.7}.ans small{font-weight:500;font-size:12px;color:#cfe5ff}
+.btn.big{font-size:22px;padding:22px 10px}
+#fmSaid{font-size:16px;padding:12px}
 #toast{position:fixed;left:50%;bottom:120px;transform:translateX(-50%);background:#f5cf5f;color:#0a0f1c;font-weight:800;padding:10px 18px;border-radius:20px;opacity:0;transition:opacity .2s;z-index:9;pointer-events:none}
 #toast.on{opacity:1}
 </style>
@@ -67,7 +84,11 @@ label{display:block;font-weight:700;font-size:14px;color:#9fb3d1;margin:6px 0}
 </header>
 <div id="info"></div>
 <section id="main"></section>
-<details id="tools"><summary>⚙️ Scor manual · nume echipe</summary><div id="toolsBody"></div></details>
+<details id="dir" open><summary>🎬 Regizor · sunete pe TV</summary><div id="dirBody" class="sfx">
+  <button data-sfx="applause">👏 Aplauze</button><button data-sfx="drumroll">🥁 Tobe</button><button data-sfx="suspense">😬 Suspans</button>
+  <button data-sfx="aww">😮 Ooo…</button><button data-sfx="ding">🔔 Ding</button><button data-sfx="wrong">❌ Buzzer</button><button data-sfx="fanfare">🎺 Fanfară</button>
+</div></details>
+<details id="tools"><summary>⚙️ Scor manual · abandon joc</summary><div id="toolsBody"></div></details>
 <div id="dock"><button id="undo">↶<br>Undo</button><button id="xbtn">✕ GREȘIT</button></div>
 <div id="toast"></div>
 <script src="config.js"></script>
@@ -82,60 +103,136 @@ if (!C || !K) document.body.innerHTML = '<div style="padding:30px;font:700 20px 
 const cl = FeudClient({ channel: FeudNet.hostName(C, K), role: 'host', onState: render, onNope: () => toast('Acțiune indisponibilă acum') });
 const act = (name, args) => { cl.send('action', { name, args }); navigator.vibrate?.(25); };
 function toast(m){ const t=$('#toast'); t.textContent=m; t.classList.add('on'); setTimeout(()=>t.classList.remove('on'),1400); }
-$('#xbtn').onclick = () => act('strike');
 $('#undo').onclick = () => act('undo');
+$('#xbtn').onclick = () => {
+  if (S && S.phase==='fm') act('fmAnswer', { idx: -1, text: ($('#fmSaid')?.value || '').trim() });
+  else act('strike');
+};
+$('#dirBody').onclick = e => { const b = e.target.closest('[data-sfx]'); if (b) act('sfx', { name: b.dataset.sfx }); };
 
-const PH = { lobby:'Lobby', intro:'Pregătire rundă', faceoff:'Face-off', choice:'Joacă / Pasează', play:'Joc', steal:'Furt', roundEnd:'Final de rundă', gameOver:'Final de joc' };
-let S;
+const PH = { lobby:'Lobby', teamIntro:'Prezentarea echipelor', intro:'Pregătire rundă', faceoff:'Face-off', choice:'Joacă / Pasează', play:'Joc', steal:'Furt', roundEnd:'Final de rundă', gameOver:'Final de joc', fmIntro:'Banii rapizi · pregătire', fm:'Banii rapizi' };
+let S, fmEnd = 0, fmRun = false;
+
+// Cronometrul finalei, afișat local
+setInterval(() => {
+  const el = $('#fmClock'); if (!el || !S || !S.fm) return;
+  const ms = fmRun ? Math.max(0, fmEnd - Date.now()) : S.fm.remaining;
+  el.textContent = Math.ceil(ms/1000);
+}, 200);
 
 function render(st){
   S = st;
   const T = st.teams, nm = t => esc(T[t].name);
-  $('#ph').textContent = PH[st.phase];
-  $('#rd').textContent = st.roundIdx>=0 && st.phase!=='lobby' ? `Runda ${st.roundIdx+1}/${st.totalRounds}${st.multiplier>1?' · ×'+st.multiplier:''}` : '';
+  const ph = st.phase, f = st.faceoff, fm = st.fm;
+  if (fm) { fmRun = fm.running; fmEnd = Date.now() + fm.remaining; }
+  $('#ph').textContent = PH[ph] || ph;
+  $('#rd').textContent = st.roundIdx>=0 && !['lobby','teamIntro','gameOver','fmIntro','fm'].includes(ph) ? `Runda ${st.roundIdx+1}/${st.totalRounds}${st.multiplier>1?' · ×'+st.multiplier:''}` : '';
   for (const t of ['A','B']) {
     const el = $('#s'+t);
     el.innerHTML = `<span>${nm(t)}</span><b>${T[t].score}</b>`;
-    el.classList.toggle('on', st.control===t && ['play','steal'].includes(st.phase) || st.faceoff?.turn===t && st.phase==='faceoff');
+    el.classList.toggle('on', st.control===t && ['play','steal'].includes(ph) || f?.turn===t && ph==='faceoff');
   }
   $('#undo').disabled = !st.canUndo;
+  const pd = st.podium || {};
+  const podium = pd.A && pd.B ? `🎤 La pupitru: <b>${esc(pd.A)}</b> vs <b>${esc(pd.B)}</b>` : '';
 
   // Info / ce urmează
   let info = '', cls = '', sub = '';
-  const ph = st.phase, f = st.faceoff;
-  if (ph==='lobby') { info = 'Setează numele echipelor și pornește jocul.'; sub = `Telefoane conectate: ${nm('A')} ${st.presence.A||0} · ${nm('B')} ${st.presence.B||0}`; }
-  if (ph==='intro') { info = 'Citește întrebarea, apoi deschide buzzerele.'; sub = 'Pe TV întrebarea apare când deschizi buzzerele. Poți schimba întrebarea dacă nu-ți place.'; }
+  if (ph==='lobby') { info = 'Setează echipele și jucătorii, apoi pornește jocul.'; sub = `Telefoane conectate: ${nm('A')} ${st.presence.A||0} · ${nm('B')} ${st.presence.B||0}. Jucătorii îi pot scrie și echipele de pe telefonul lor.`; }
+  if (ph==='teamIntro') { info = 'Pe TV sunt prezentate echipele.'; sub = 'Când ai terminat de prezentat, pornește runda 1.'; }
+  if (ph==='intro') { info = podium || 'Citește întrebarea, apoi deschide buzzerele.'; sub = st.questionShown ? 'Întrebarea e pe TV. Deschide buzzerele când ai terminat de citit.' : 'Poți arăta întrebarea pe TV înainte de buzzere, sau direct deschide buzzerele.'; }
   if (ph==='faceoff') {
-    if (st.buzz.open) { info = '🔔 Buzzerele sunt deschise…'; sub = 'Dacă cineva a strigat fără telefon, folosește „Buzz manual”.'; }
-    else if (f.turn) { info = `Răspunde: ${nm(f.turn)}`; cls = f.turn; sub = f.turn===f.first ? 'Apasă răspunsul spus sau ✕ dacă nu e pe listă. Răspunsul nr. 1 câștigă direct.' : 'A doua echipă: un răspuns mai bun câștigă controlul.'; }
+    if (st.buzz.open) { info = '🔔 Buzzerele sunt deschise…'; sub = podium ? podium.replace('🎤 La pupitru: ','Doar ') + ' apasă. Dacă cineva a strigat fără telefon, folosește „Buzz manual”.' : 'Dacă cineva a strigat fără telefon, folosește „Buzz manual”.'; }
+    else if (f.turn) { info = `Răspunde: ${nm(f.turn)}${pd[f.turn] ? ' ('+esc(pd[f.turn])+')' : ''}`; cls = f.turn; sub = f.turn===f.first ? 'Apasă răspunsul spus sau ✕ dacă nu e pe listă. Răspunsul nr. 1 câștigă direct.' : 'A doua echipă: un răspuns mai bun câștigă controlul.'; }
     else { info = 'Niciun răspuns nu a fost pe listă.'; sub = 'Redeschide buzzerele pentru un nou face-off (punctele dezvăluite rămân în bancă).'; }
   }
   if (ph==='choice') { info = `${nm(st.faceoffWinner)} au câștigat face-off-ul`; cls = st.faceoffWinner; sub = 'Întreabă-i: joacă sau pasează?'; }
   if (ph==='play') { info = `Joacă ${nm(st.control)} · ✕ ${st.strikes}/3`; cls = st.control; sub = 'Apasă răspunsurile corecte. La al 3-lea ✕ începe furtul.'; }
   if (ph==='steal') { info = `FURT: ${nm(st.steal.team)} – un singur răspuns`; cls = st.steal.team; sub = 'Răspuns pe listă = furt reușit (apasă-l). Nu e pe listă = ✕ și punctele merg la '+nm(st.control)+'.'; }
   if (ph==='roundEnd') { info = `Runda câștigată de ${nm(st.roundWinner)} (+${st.award})`; cls = st.roundWinner; sub = 'Poți dezvălui restul răspunsurilor (fără puncte), apoi treci mai departe.'; }
-  if (ph==='gameOver') { const w = T.A.score===T.B.score?null:(T.A.score>T.B.score?'A':'B'); info = w ? `🏆 Câștigă ${nm(w)}!` : 'Egalitate!'; cls = w||''; }
+  if (ph==='gameOver') { const w = T.A.score===T.B.score?null:(T.A.score>T.B.score?'A':'B'); info = w ? `🏆 Câștigă ${nm(w)}!` : 'Egalitate!'; cls = w||''; sub = 'Urmează finala „Banii rapizi” pentru echipa câștigătoare (opțional).'; }
+  if (ph==='fmIntro') { info = `💰 Banii rapizi · ${nm(fm.team)}`; cls = fm.team; sub = 'Alege cei doi jucători și verifică întrebările. Jucătorul 2 iese din cameră cât joacă primul.'; }
+  if (ph==='fm') {
+    cls = fm.team;
+    const pn = esc(fm.players[fm.player]);
+    if (fm.stage==='ready') { info = `${pn} · ${fm.player===0?20:25} secunde`; sub = 'Citește prima întrebare și pornește cronometrul. Răspunsurile le apeși din listă.'; }
+    if (fm.stage==='run') { info = `${pn} răspunde…`; sub = fm.player===1 ? 'Dacă repetă un răspuns al primului jucător, apasă-l oricum: TV-ul dă „Repetat!” și el trebuie să spună altceva.' : '„Pas” sare peste întrebare; reveniți la ea dacă rămâne timp.'; }
+    if (fm.stage==='reveal') { info = `Dezvăluie răspunsurile lui ${pn}`; sub = 'Citește fiecare răspuns cu voce tare, apoi apasă „Dezvăluie”.'; }
+    if (fm.stage==='done') { info = fm.total>=fm.target ? `🏆 ${fm.total} de puncte — AU CÂȘTIGAT!` : `${fm.total} de puncte — nu au ajuns la ${fm.target}`; }
+  }
   $('#info').className = cls; $('#info').innerHTML = info + (sub ? `<small>${sub}</small>` : '');
 
-  // X activ?
-  const xOK = (ph==='faceoff' && f.turn && f[f.turn]===null) || ph==='play' || ph==='steal';
+  // Butonul mare roșu
+  const fmRunning = ph==='fm' && ['ready','run'].includes(fm.stage);
+  const xOK = (ph==='faceoff' && f.turn && f[f.turn]===null) || ph==='play' || ph==='steal' || fmRunning;
   $('#xbtn').disabled = !xOK;
-  $('#xbtn').textContent = ph==='steal' ? '✕ FURT RATAT' : '✕ GREȘIT';
+  $('#xbtn').textContent = ph==='steal' ? '✕ FURT RATAT' : fmRunning ? '✕ NU E PE LISTĂ' : '✕ GREȘIT';
+  $('#xbtn').style.fontSize = (ph==='steal' || fmRunning) ? '24px' : '';
 
   const M = $('#main');
-  if (ph==='lobby' && document.activeElement && document.activeElement.tagName==='INPUT' && $('#nA')) { /* nu strica ce scrie moderatorul */ }
-  else if (ph==='lobby') {
-    M.innerHTML = `
-      <label>Echipa roșie</label><input id="nA" value="${nm('A')}" maxlength="24">
-      <label>Echipa verde</label><input id="nB" value="${nm('B')}" maxlength="24">
+  const typing = document.activeElement && ['INPUT','TEXTAREA'].includes(document.activeElement.tagName) && M.contains(document.activeElement);
+  if (typing && ['lobby','fmIntro','fm'].includes(ph)) return; // nu strica ce scrie moderatorul
+
+  if (ph==='lobby') {
+    M.innerHTML = ['A','B'].map(t => `
+      <label>Echipa ${t==='A'?'roșie':'verde'}</label><input id="n${t}" value="${nm(t)}" maxlength="24">
+      <label>Jucători (câte unul pe rând, în ordinea de la pupitru)</label>
+      <textarea id="p${t}" rows="4" placeholder="Ana&#10;Mihai&#10;Ioana">${esc(T[t].players.join('\n'))}</textarea>`).join('') + `
       <div class="btns"><button class="btn go full" id="start">▶ Începe jocul (${st.totalRounds} runde)</button></div>
       <p class="muted" style="margin-top:14px">Întrebări nefolosite: ${st.unusedCount} din ${st.totalQuestions}. Întrebările jucate nu se repetă până nu se termină baza.</p>
       <div class="btns"><button class="btn ghost full" id="resetUsed">Resetează istoricul întrebărilor</button></div>`;
-    const save = t => act('setTeamName', { team:t, name: $('#n'+t).value.trim() });
-    $('#nA').onchange = () => save('A'); $('#nB').onchange = () => save('B');
-    $('#start').onclick = () => { save('A'); save('B'); setTimeout(()=>act('startGame'), 120); };
+    const saveN = t => act('setTeamName', { team:t, name: $('#n'+t).value.trim() });
+    const saveP = t => act('setPlayers', { team:t, players: $('#p'+t).value });
+    for (const t of ['A','B']) { $('#n'+t).onchange = () => saveN(t); $('#p'+t).onchange = () => saveP(t); }
+    $('#start').onclick = () => { ['A','B'].forEach(t => { saveN(t); saveP(t); }); setTimeout(()=>act('startGame'), 150); };
     $('#resetUsed').onclick = () => { if (confirm('Toate cele '+st.totalQuestions+' întrebări vor fi din nou disponibile. Continui?')) act('resetUsed'); };
-  } else {
+  }
+  else if (ph==='teamIntro') {
+    M.innerHTML = ['A','B'].map(t => `<div class="plist ${t}"><b>${nm(t)}</b>${T[t].players.map(esc).join(' · ') || '<i>fără jucători</i>'}</div>`).join('') +
+      `<div class="btns"><button class="btn go full" data-a="beginRounds">▶ Începe runda 1</button></div>`;
+  }
+  else if (ph==='fmIntro') {
+    const pl = T[fm.team].players;
+    M.innerHTML = `
+      <label>Echipa care joacă</label>
+      <div class="btns"><button class="btn ${fm.team==='A'?'A':'ghost'}" data-fmteam="A">${nm('A')}</button><button class="btn ${fm.team==='B'?'B':'ghost'}" data-fmteam="B">${nm('B')}</button></div>
+      <datalist id="plist">${pl.map(p=>`<option value="${esc(p)}">`).join('')}</datalist>
+      <label>Jucătorul 1 (20 de secunde)</label><input id="fp1" list="plist" value="${esc(fm.players[0])}" maxlength="20">
+      <label>Jucătorul 2 (25 de secunde)</label><input id="fp2" list="plist" value="${esc(fm.players[1])}" maxlength="20">
+      <label>Întrebările finalei</label>
+      ${fm.questions.map((q,i)=>`<div class="fmq"><span class="n">${i+1}</span><span class="t">${esc(q.text)}</span><button data-swap="${i}">🔄</button></div>`).join('')}
+      <div class="btns"><button class="btn go full" id="fmGo">▶ Începe Banii rapizi</button></div>`;
+    const saveP = () => act('fmSetPlayers', { p1: $('#fp1').value, p2: $('#fp2').value });
+    $('#fp1').onchange = saveP; $('#fp2').onchange = saveP;
+    M.querySelectorAll('[data-fmteam]').forEach(b => b.onclick = () => act('fmSetup', { team: b.dataset.fmteam }));
+    M.querySelectorAll('[data-swap]').forEach(b => b.onclick = () => act('fmSwap', { i: +b.dataset.swap }));
+    $('#fmGo').onclick = () => { saveP(); setTimeout(() => act('fmStart'), 150); };
+  }
+  else if (ph==='fm') {
+    const P = fm.player, q = fm.questions[fm.cur];
+    const prog = fm.questions.map((qq,i) => { const c = qq.cells[P]; return `<span class="pg ${i===fm.cur&&['ready','run'].includes(fm.stage)?'cur':''} ${c.filled?'ok':''}">${i+1}${c.filled?': '+esc(c.text)+' ('+c.points+')':''}</span>`; }).join('');
+    let h = `<div class="fmTop"><div id="fmClock" class="clock">${Math.ceil(fm.remaining/1000)}</div><div><div class="muted">Total</div><div class="tot">${fm.total} / ${fm.target}</div></div></div><div class="prog">${prog}</div>`;
+    if (['ready','run'].includes(fm.stage)) {
+      const p1idx = P===1 ? fm.questions[fm.cur].cells[0].idx : undefined;
+      h += `<div id="q">${fm.cur+1}/5 · ${esc(q.text)}</div>
+        <div id="answers">${q.answers.map((a,i)=>`<button class="ans ${p1idx===i?'p1':''}" data-fa="${i}"><span class="n">${i+1}</span><span class="t">${esc(a.text)}${p1idx===i?' <small>(spus de '+esc(fm.players[0])+')</small>':''}</span><span class="p">${a.points}</span></button>`).join('')}</div>
+        <input id="fmSaid" placeholder="Ce a spus (dacă nu e pe listă)" maxlength="24">
+        <div class="btns">
+          <button class="btn ${fm.running?'ghost':'go'}" data-a="fmTimer" data-run="${fm.running?0:1}">${fm.running?'⏸ Oprește timpul':'▶ Pornește timpul'}</button>
+          <button class="btn ghost" data-a="fmPass">⏭ Pas</button>
+          <button class="btn ghost full" data-a="fmFinishRun">⏹ Termină runda jucătorului</button>
+        </div>`;
+    } else if (fm.stage==='reveal') {
+      const k = fm.revealed[P];
+      h += k < 5 ? `<div class="btns"><button class="btn go full big" data-a="fmRevealNext">✨ Dezvăluie răspunsul ${k+1}/5</button></div>`
+                 : (P===0 ? `<div class="btns"><button class="btn go full big" data-a="fmNextPlayer">▶ Jucătorul 2: ${esc(fm.players[1])}</button></div><p class="muted">Răspunsurile lui ${esc(fm.players[0])} se ascund pe TV cât joacă ${esc(fm.players[1])}.</p>` : '');
+    } else if (fm.stage==='done') {
+      h += `<div class="btns"><button class="btn go full" data-a="newGame" data-confirm="1">🎄 Joc nou</button></div>`;
+    }
+    M.innerHTML = h;
+    M.querySelectorAll('[data-fa]').forEach(b => b.onclick = () => act('fmAnswer', { idx: +b.dataset.fa }));
+  }
+  else {
     M.innerHTML = `<div id="q">${esc(st.question?.text)}</div><div class="bank">Bancă rundă:<b>${st.bank}</b>${st.multiplier>1?` <span style="color:#f5cf5f">(×${st.multiplier})</span>`:''}</div><div id="answers"></div><div class="btns" id="ctl"></div>`;
     const canReveal = (ph==='faceoff' && f.turn) || ph==='play' || ph==='steal' || ph==='roundEnd' || ph==='gameOver';
     $('#answers').innerHTML = (st.question?.answers || []).map((a,i) => {
@@ -144,9 +241,8 @@ function render(st){
         <span class="n">${i+1}</span><span class="t">${esc(a.text)}</span><span class="p">${a.points*st.multiplier}</span></button>`;
     }).join('');
     $('#answers').onclick = e => { const b = e.target.closest('.ans'); if (b && !b.disabled) act('reveal', { idx: +b.dataset.i }); };
-
-    const C = $('#ctl'); let h = '';
-    if (ph==='intro') h = `<button class="btn go full" data-a="openBuzzers">🔔 Deschide buzzerele</button><button class="btn ghost full" data-a="swapQuestion">🔄 Schimbă întrebarea</button>`;
+    let h = '';
+    if (ph==='intro') h = `<button class="btn go full" data-a="openBuzzers">🔔 Deschide buzzerele</button><button class="btn ghost" data-a="showQuestion" ${st.questionShown?'disabled':''}>📺 Arată întrebarea pe TV</button><button class="btn ghost" data-a="swapQuestion">🔄 Schimbă întrebarea</button>`;
     if (ph==='faceoff') {
       if (st.buzz.open) h = `<button class="btn A" data-a="manualBuzz" data-t="A">Buzz manual<br>${nm('A')}</button><button class="btn B" data-a="manualBuzz" data-t="B">Buzz manual<br>${nm('B')}</button>`;
       else h = `<button class="btn ${f.turn?'ghost':'go'} full" data-a="openBuzzers">🔔 Redeschide buzzerele</button>`;
@@ -155,14 +251,20 @@ function render(st){
     if (ph==='choice') h = `<button class="btn go" data-a="choose" data-play="1">▶ JOACĂ</button><button class="btn ${FEUD.OTHER[st.faceoffWinner]}" data-a="choose" data-play="0">⇄ PASEAZĂ</button>`;
     if (ph==='roundEnd') h = `<button class="btn ghost full" data-a="revealAll" ${st.revealed.every(Boolean)?'disabled':''}>Dezvăluie toate răspunsurile rămase</button>
       <button class="btn go full" data-a="nextRound">${st.roundIdx+1 >= st.totalRounds ? '🏆 Vezi câștigătorul' : '▶ Runda ' + (st.roundIdx+2) + (st.roundMults[st.roundIdx+1]>1?' (×'+st.roundMults[st.roundIdx+1]+')':'')}</button>`;
-    if (ph==='gameOver') h = `<button class="btn ghost full" data-a="revealAll" ${st.revealed.every(Boolean)?'disabled':''}>Dezvăluie răspunsurile rămase</button><button class="btn go full" data-a="newGame" data-confirm="1">🎄 Joc nou</button>`;
-    C.innerHTML = h;
-    C.onclick = e => {
-      const b = e.target.closest('[data-a]'); if (!b) return;
-      if (b.dataset.confirm && !confirm('Pornești un joc nou? Scorurile se resetează.')) return;
-      act(b.dataset.a, { team: b.dataset.t, play: b.dataset.play === '1' });
-    };
+    if (ph==='gameOver') {
+      const w = T.A.score===T.B.score ? null : (T.A.score>T.B.score?'A':'B');
+      h = `<button class="btn ghost full" data-a="revealAll" ${st.revealed.every(Boolean)?'disabled':''}>Dezvăluie răspunsurile rămase</button>` +
+        (w ? `<button class="btn go full" data-a="fmSetup" data-t="${w}">💰 Banii rapizi cu ${nm(w)}</button>`
+           : `<button class="btn A" data-a="fmSetup" data-t="A">💰 Banii rapizi<br>${nm('A')}</button><button class="btn B" data-a="fmSetup" data-t="B">💰 Banii rapizi<br>${nm('B')}</button>`) +
+        `<button class="btn ghost full" data-a="newGame" data-confirm="1">🎄 Joc nou</button>`;
+    }
+    $('#ctl').innerHTML = h;
   }
+  M.onclick = e => {
+    const b = e.target.closest('[data-a]'); if (!b || b.disabled) return;
+    if (b.dataset.confirm && !confirm('Pornești un joc nou? Scorurile se resetează.')) return;
+    act(b.dataset.a, { team: b.dataset.t, play: b.dataset.play === '1', run: b.dataset.run === '1' });
+  };
 
   // Unelte
   $('#toolsBody').innerHTML = ['A','B'].map(t => `<div class="adj"><span>${nm(t)}: ${T[t].score}</span>

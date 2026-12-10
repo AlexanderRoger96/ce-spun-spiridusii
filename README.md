@@ -41,6 +41,18 @@ Creează un repository nou și urcă tot conținutul acestui folder, cu `config.
 
 Codul rămâne același dacă dai refresh la TV. Jocul se salvează în browserul laptopului, deci un refresh nu pierde nimic. „Cod nou” (în lobby) generează o cameră nouă.
 
+## Ce e nou
+- **Jucători și prezentarea echipelor**: în lobby, fiecare echipă își scrie jucătorii (de pe telefonul echipei sau de la moderator). La start, TV-ul prezintă echipele, cu „VS”.
+- **Face-off pe rotație**: în fiecare rundă vine la pupitru următorul jucător din listă (🎤 apare pe TV, pe telefonul echipei și la moderator).
+- **Banii rapizi** (finala, opțională, după runda 7): 2 jucători din echipa câștigătoare, 5 întrebări, 20 și 25 de secunde, ținta 200 de puncte.
+  - Cât joacă primul, al doilea iese din cameră; răspunsurile primului se ascund pe TV cât joacă al doilea.
+  - Moderatorul apasă răspunsul spus, „Nu e pe listă” (butonul roșu) sau „Pas”; dacă al doilea repetă un răspuns, TV-ul dă „Repetat!”.
+  - La final, moderatorul dezvăluie răspunsurile unul câte unul.
+- **Regizor**: butoane pe telefonul moderatorului pentru aplauze, tobe, suspans, „Ooo…”, ding, buzzer și fanfară, redate pe TV.
+- **„Arată întrebarea pe TV”** separat de deschiderea buzzerelor.
+- **Animații noi**: tabla se aprinde slot cu slot la începutul rundei, iar punctele zboară din răspuns în bancă.
+- **Sunete proprii (opțional)**: pune fișiere .mp3 în folderul `sounds/` (lista de nume e în `sounds/CITESTE.txt`); cele lipsă rămân sintetizate.
+
 ## Regulile (7 runde: 1–4 normale, 5–6 duble, 7 triplă)
 1. **Pregătire**: citești întrebarea pe telefon (o poți schimba), apoi apeși **Deschide buzzerele**. Abia atunci apare și pe TV.
 2. **Face-off**: primul buzzer răspunde. Apeși răspunsul spus sau **✕**.

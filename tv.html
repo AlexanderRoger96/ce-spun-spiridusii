@@ -144,6 +144,73 @@ html,body{width:100%;height:100%;overflow:hidden;background:#020823;font-family:
 #over .t3{font-weight:800;font-size:60px}
 #confetti{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:41}
 #audio{position:absolute;bottom:130px;left:50%;transform:translateX(-50%);z-index:50;padding:12px 26px;border-radius:30px;background:#ffd21f;color:#0a1440;font-weight:900;font-size:24px;cursor:pointer}
+
+/* Jucătorul de la pupitru */
+.team .who{height:40px;margin-top:-2px;display:grid;place-items:center;font-weight:900;font-size:24px;color:#0a1440;background:linear-gradient(180deg,#fff,#cfe9ff);border-radius:0;opacity:0;transition:opacity .3s}
+.team .who.on{opacity:1}
+/* Aprinderea tablei la intro */
+.slot .num{transition:transform .35s cubic-bezier(.2,1.6,.4,1),opacity .25s}
+.slot.dark .face{filter:brightness(.35) saturate(.6)}
+.slot.dark .num{opacity:0;transform:scale(.3)}
+.slot.lit .face{animation:litup .5s}
+@keyframes litup{0%{filter:brightness(2.2)}100%{filter:brightness(1)}}
+
+/* Prezentarea echipelor */
+#teamIntro{position:absolute;inset:0;z-index:12;display:none;align-items:center;justify-content:center;gap:70px;background:radial-gradient(ellipse at 50% 50%,rgba(3,12,50,.35),rgba(2,8,35,.85))}
+#teamIntro.on{display:flex}
+#teamIntro .col{width:620px;text-align:center}
+#teamIntro .plate{font-weight:900;font-size:64px;line-height:1.05;text-transform:uppercase;padding:22px 20px;border-radius:30px 30px 0 0;text-shadow:0 4px 0 rgba(0,0,0,.4)}
+#teamIntro .A .plate{background:linear-gradient(180deg,#ff6670,#c4101c)}#teamIntro .B .plate{background:linear-gradient(180deg,#4ff08d,#0e8a3c)}
+#teamIntro .list{padding:12px;border-radius:0 0 34px 34px;background:linear-gradient(180deg,#f4fbff,#9ccff5 50%,#e9f6ff);box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#teamIntro .list .in{border-radius:0 0 26px 26px;padding:24px;min-height:360px;display:flex;flex-direction:column;gap:14px;background:linear-gradient(180deg,#1d5fd6 0%,#123fa8 48%,#2a7ff0 52%,#1a56c8 100%)}
+#teamIntro .pl{font-weight:800;font-size:52px;line-height:1.1;padding:10px 20px;border-radius:16px;background:rgba(3,14,60,.45);border:3px solid rgba(255,255,255,.35);opacity:0;transform:translateX(-60px)}
+#teamIntro .B .pl{transform:translateX(60px)}
+#teamIntro .pl.show{animation:plin .45s cubic-bezier(.2,1.4,.4,1) forwards}
+@keyframes plin{to{opacity:1;transform:none}}
+#teamIntro .vs{font-size:180px;line-height:1}
+#teamIntro .col.slide{animation:colin .6s cubic-bezier(.2,1.3,.4,1) both}
+#teamIntro .B.slide{animation-delay:.15s}
+@keyframes colin{0%{opacity:0;transform:translateY(80px) scale(.9)}100%{opacity:1;transform:none}}
+
+/* Banii rapizi */
+#fmView{position:absolute;inset:0;z-index:4;display:none}
+#fmView.on{display:block}
+#fmView .hdr{position:absolute;top:30px;left:120px;right:120px;height:190px;display:flex;align-items:center;justify-content:space-between}
+#fmView .title{font-size:96px;line-height:.95;text-align:left}
+#fmView .title small{display:block;font-size:34px;color:#cfe5ff;-webkit-text-fill-color:#cfe5ff;letter-spacing:4px}
+#fmTimerBox{position:absolute;left:50%;top:0;transform:translateX(-50%);flex-shrink:0;width:200px;height:200px;border-radius:50%;padding:10px;background:linear-gradient(180deg,#f4fbff,#9ccff5 50%,#e9f6ff);box-shadow:0 0 50px rgba(60,170,255,.5)}
+#fmTimerBox .in{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#1d5fd6 0%,#123fa8 48%,#2a7ff0 52%,#1a56c8 100%)}
+#fmTimer{font-size:110px;line-height:1}
+#fmTimerBox.run{animation:tpulse 1s infinite}
+#fmTimerBox.low .in{background:linear-gradient(180deg,#ff5050,#a00010)}
+@keyframes tpulse{50%{box-shadow:0 0 80px rgba(255,210,31,.85)}}
+#fmTotalBox{min-width:330px;padding:10px;border-radius:30px;background:linear-gradient(180deg,#f4fbff,#9ccff5 50%,#e9f6ff)}
+#fmTotalBox .in{border-radius:22px;padding:10px 30px;text-align:center;background:linear-gradient(180deg,#1d5fd6 0%,#123fa8 48%,#2a7ff0 52%,#1a56c8 100%)}
+#fmTotalBox .k{font-weight:900;font-size:28px;letter-spacing:3px;color:#cfe5ff}
+#fmTotal{font-size:110px;line-height:1}
+#fmTotalBox .g{font-weight:800;font-size:22px;color:#cfe5ff}
+#fmTotalBox.win{animation:tpulse .8s infinite}
+#fmBoard{position:absolute;left:150px;right:150px;top:250px;height:640px;border-radius:46px;padding:12px;background:linear-gradient(180deg,#8fd3ff,#3f9ff0 40%,#1d6ad8);box-shadow:0 20px 70px rgba(0,0,0,.65),0 0 60px rgba(40,150,255,.45)}
+#fmBoard .in{width:100%;height:100%;border-radius:36px;padding:20px 40px 30px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:56px repeat(5,1fr);gap:16px 40px;background:linear-gradient(180deg,#2a86ee 0%,#1a63d4 50%,#1552c0 100%)}
+#fmBoard .ph{display:grid;place-items:center;font-weight:900;font-size:34px;text-transform:uppercase;border-radius:14px;background:rgba(3,14,60,.5);border:3px solid rgba(255,255,255,.3)}
+#fmBoard .ph.cur{background:linear-gradient(180deg,#ffe066,#ff9500);color:#0a1440;border-color:#fff}
+.fc{position:relative;border-radius:18px;border:5px solid #eef8ff;overflow:hidden;display:flex;box-shadow:0 4px 0 rgba(0,20,80,.45);background:linear-gradient(180deg,#8fe0ff 0%,#4fc0fb 30%,#2ea4f2 70%,#3ab0f6 100%)}
+.fc .t{flex:1;display:grid;place-items:center;padding:0 14px;font-weight:800;font-size:50px;white-space:nowrap;color:#fff;text-shadow:0 3px 0 #061a52;opacity:0}
+.fc .p{width:130px;display:grid;place-items:center;font-size:70px;opacity:0;transform:rotateX(90deg)}
+.fc.shown{background:linear-gradient(180deg,#2c6be0 0%,#1747b4 45%,#0f348e 100%)}
+.fc.shown .t{opacity:1}
+.fc.shown .p{opacity:1;transform:none;background:linear-gradient(180deg,#1f5bd0,#0b2b7c);border-left:3px solid rgba(255,255,255,.25)}
+.fc.anim .t{animation:ftxt .4s both}
+.fc.anim .p{animation:fpts .45s .75s both}
+@keyframes ftxt{0%{opacity:0;transform:translateY(20px)}100%{opacity:1;transform:none}}
+@keyframes fpts{0%{opacity:0;transform:rotateX(90deg)}100%{opacity:1;transform:none}}
+.fc.covered{background:linear-gradient(180deg,#123b92,#0a2a70);border-color:#6f9fe0}
+.fc.covered::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 18px,rgba(255,255,255,.05) 18px 36px)}
+.fc.filled:not(.shown):not(.covered)::after{content:'✓';position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:40px;font-weight:900;color:rgba(10,30,90,.45)}
+.fc.zero .p{color:#ff8080}
+#fmQ{position:absolute;left:150px;right:150px;bottom:26px;height:120px;display:grid;place-items:center;text-align:center;padding:0 30px;font-weight:800;font-size:46px;line-height:1.1;border-radius:22px;background:rgba(3,14,60,.85);border:3px solid rgba(120,200,255,.55)}
+#fmQ .n{color:#ffd21f;margin-right:14px}
+
 #conn{position:absolute;right:12px;bottom:10px;width:14px;height:14px;border-radius:50%;background:#e33;z-index:50}
 #conn.ok{background:#2c5}
 </style>
@@ -157,12 +224,27 @@ html,body{width:100%;height:100%;overflow:hidden;background:#020823;font-family:
 
   <div id="bankBox"><div class="in"><div id="bank" class="ynum">0</div></div></div>
 
-  <div class="team A" id="tA"><div class="nm"></div><div class="box"><div class="in"><div class="score ynum">0</div></div></div><div class="tag"></div><div class="xs"><b>✕</b><b>✕</b><b>✕</b></div></div>
-  <div class="team B" id="tB"><div class="nm"></div><div class="box"><div class="in"><div class="score ynum">0</div></div></div><div class="tag"></div><div class="xs"><b>✕</b><b>✕</b><b>✕</b></div></div>
+  <div class="team A" id="tA"><div class="nm"></div><div class="who"></div><div class="box"><div class="in"><div class="score ynum">0</div></div></div><div class="tag"></div><div class="xs"><b>✕</b><b>✕</b><b>✕</b></div></div>
+  <div class="team B" id="tB"><div class="nm"></div><div class="who"></div><div class="box"><div class="in"><div class="score ynum">0</div></div></div><div class="tag"></div><div class="xs"><b>✕</b><b>✕</b><b>✕</b></div></div>
 
   <div id="board"><div class="in" id="slots"></div></div>
   <div id="question" class="hidden"></div>
 
+
+  <div id="teamIntro">
+    <div class="col A"><div class="plate"></div><div class="list"><div class="in"></div></div></div>
+    <div class="vs ynum">VS</div>
+    <div class="col B"><div class="plate"></div><div class="list"><div class="in"></div></div></div>
+  </div>
+  <div id="fmView">
+    <div class="hdr">
+      <div class="title ynum">BANII RAPIZI<small id="fmTeam"></small></div>
+      <div id="fmTimerBox"><div class="in"><div id="fmTimer" class="ynum">20</div></div></div>
+      <div id="fmTotalBox"><div class="in"><div class="k">TOTAL</div><div id="fmTotal" class="ynum">0</div><div class="g">ȚINTA: 200</div></div></div>
+    </div>
+    <div id="fmBoard"><div class="in" id="fmGrid"></div></div>
+    <div id="fmQ"></div>
+  </div>
   <div id="lobby">
     <div class="logo"><span class="l1">Ce spun</span><span class="l2">Spiridușii</span></div>
     <div class="row">
@@ -238,7 +320,7 @@ async function boot(){
   save();
   if (!FeudNet.online) $('#warn').style.display = 'block';
   const setConn = ok => $('#conn').classList.toggle('ok', ok);
-  pub = FeudNet.open(FeudNet.pubName(CODE), ['hello','ping','buzz'], setConn);
+  pub = FeudNet.open(FeudNet.pubName(CODE), ['hello','ping','buzz','team'], setConn);
   hostCh = FeudNet.open(FeudNet.hostName(CODE, SECRET), ['hello','ping','action'], ()=>{});
   const seen = p => { if (p && p.id) { const isNew = !peers.has(p.id); peers.set(p.id, { role: p.role, t: p.t, last: Date.now() }); return isNew; } };
   let lastPres = '';
@@ -248,6 +330,9 @@ async function boot(){
   hostCh.on('hello', p => { seen(p); broadcast(null); presCheck(); });
   hostCh.on('ping', p => { if (seen(p)) broadcast(null); presCheck(); });
   pub.on('buzz', p => { seen(p); const ev = engine.buzz(p.t); if (ev) commit(ev); });
+  pub.on('team', p => { seen(p); if (p && p.name === 'setPlayers' && (p.t === 'A' || p.t === 'B') && engine.state.phase === 'lobby') { const ev = engine.apply('setPlayers', { team: p.t, players: p.players }); if (ev) commit(ev); } });
+  setInterval(() => { const ev = engine.tick(); if (ev) commit(ev); }, 200); // cronometrul finalei
+  requestAnimationFrame(fmClock);
   hostCh.on('action', ({ name, args } = {}) => { const ev = engine.apply(name, args || {}); if (ev) commit(ev); else hostCh.send('nope', { name }); });
   setInterval(() => { presCheck(); broadcast(null); }, 4000); // resincronizare periodică
   onState(engine.view(false, presence()), null);
@@ -267,7 +352,7 @@ function renderQRs(){
 }
 
 let S = null;
-const shown = { A: 0, B: 0, bank: 0 };
+const shown = { A: 0, B: 0, bank: 0, fm: 0 };
 let busyUntil = 0, holdBank = null, holdScores = false;
 const wait = ms => new Promise(r => setTimeout(r, ms));
 
@@ -315,13 +400,15 @@ function renderTeams(st){
   for (const t of ['A','B']) {
     const el = $('#t'+t), tm = st.teams[t];
     el.querySelector('.nm').textContent = tm.name;
+    const who = el.querySelector('.who'), pn = st.podium && st.podium[t];
+    who.textContent = pn ? '🎤 ' + pn : ''; who.classList.toggle('on', !!pn && ['intro','faceoff'].includes(st.phase));
     if (!holdScores && performance.now() > busyUntil) { shown[t] = tm.score; el.querySelector('.score').textContent = tm.score; }
     let tag = '', active = false, armed = false, strikes = 0, boxes = 3;
     const ph = st.phase;
     if (ph==='faceoff') {
       if (st.buzz.open) { tag='BUZZER!'; armed = true; }
       else if (st.faceoff.turn===t) { tag='RĂSPUNDE'; active = true; }
-    } else if (ph==='choice' && st.faceoffWinner===t) { tag='JOACĂ / PASEAZĂ?'; active = true; }
+    } else if (ph==='choice' && st.faceoffWinner===t) { tag='JOACĂ?'; active = true; }
     else if (ph==='play' && st.control===t) { tag='JOACĂ'; active = true; strikes = st.strikes; }
     else if (ph==='steal') {
       if (st.steal.team===t) { tag='FURĂ!'; active = true; boxes = 1; }
@@ -337,7 +424,7 @@ function renderTeams(st){
 }
 function renderTop(st){
   const r = $('#round');
-  if (st.phase==='lobby' || st.phase==='gameOver') { r.style.display='none'; return; }
+  if (['lobby','gameOver','teamIntro','fmIntro','fm'].includes(st.phase)) { r.style.display='none'; return; }
   r.style.display='';
   r.innerHTML = `RUNDA ${st.roundIdx+1}/${st.totalRounds}${st.multiplier>1?`<span class="m">${FEUD.multLabel(st.multiplier)} ×${st.multiplier}</span>`:''}`;
 }
@@ -360,17 +447,121 @@ function renderCenter(st){
   const q = st.question, qe = $('#question');
   if (!q) return;
   if (q.text) { qe.textContent = q.text; qe.classList.remove('hidden'); }
-  else { qe.textContent = `Runda ${st.roundIdx+1} · ascultați întrebarea…`; qe.classList.add('hidden'); }
+  else { const pd = st.podium || {}; qe.textContent = pd.A && pd.B ? `La pupitru: ${pd.A}  vs  ${pd.B}` : `Runda ${st.roundIdx+1} · ascultați întrebarea…`; qe.classList.add('hidden'); }
   fitText(qe, 40);
   const bv = holdBank != null ? holdBank : (['roundEnd','gameOver'].includes(st.phase) ? 0 : st.bank);
   if (performance.now() > busyUntil && shown.bank !== bv) { countTo($('#bank'), 'bank', bv, 500); const bb=$('#bankBox'); bb.classList.remove('pulse'); void bb.offsetWidth; bb.classList.add('pulse'); }
 }
 function render(st, animIdx){
   S = st;
-  renderLobby(st); renderTop(st); renderTeams(st);
-  if (st.phase !== 'lobby') { renderCenter(st); renderBoard(st, animIdx); }
-  if (st.phase !== 'gameOver') { $('#over').classList.remove('on'); stopConfetti(); }
+  const fmOn = st.phase==='fmIntro' || st.phase==='fm';
+  renderLobby(st); renderTop(st); renderTeams(st); renderTeamIntro(st); renderFM(st);
+  ['#board','#bankBox','#question','#mini','.team.A','.team.B'].forEach(x => { if (st.phase!=='lobby') $(x).style.visibility = (fmOn || st.phase==='teamIntro') ? 'hidden' : 'visible'; });
+  if (st.phase !== 'lobby' && st.phase !== 'teamIntro' && !fmOn && st.question) { renderCenter(st); renderBoard(st, animIdx); }
+  if (st.phase !== 'gameOver') { $('#over').classList.remove('on'); if (!(st.phase==='fm' && st.fm && st.fm.stage==='done' && st.fm.total>=st.fm.target)) stopConfetti(); }
   else if (!$('#over').classList.contains('on')) showOver(st, false);
+}
+
+
+// ---- Prezentarea echipelor ----
+function renderTeamIntro(st, anim){
+  const on = st.phase==='teamIntro', box = $('#teamIntro');
+  box.classList.toggle('on', on); if (!on) return;
+  for (const t of ['A','B']) {
+    const col = box.querySelector('.col.'+t);
+    col.querySelector('.plate').textContent = st.teams[t].name;
+    const pl = st.teams[t].players.length ? st.teams[t].players : ['—'];
+    const key = JSON.stringify(pl);
+    const inn = col.querySelector('.in');
+    if (inn.dataset.k !== key || anim) {
+      inn.dataset.k = key;
+      inn.innerHTML = pl.map(n => `<div class="pl">${FEUD.esc(n)}</div>`).join('');
+      if (!anim) inn.querySelectorAll('.pl').forEach(x => x.classList.add('show'));
+    }
+  }
+}
+async function playTeamIntro(st){
+  renderTeamIntro(st, true); SFX.intro();
+  const box = $('#teamIntro');
+  box.querySelectorAll('.col').forEach(c => { c.classList.remove('slide'); void c.offsetWidth; c.classList.add('slide'); });
+  await wait(700);
+  const A = [...box.querySelectorAll('.A .pl')], B = [...box.querySelectorAll('.B .pl')];
+  for (let i = 0; i < Math.max(A.length, B.length); i++) {
+    if (A[i]) { A[i].classList.add('show'); SFX.light(); } await wait(260);
+    if (B[i]) { B[i].classList.add('show'); SFX.light(); } await wait(260);
+  }
+}
+
+// ---- Aprinderea tablei la începutul rundei ----
+async function lightBoard(){
+  const slots = [...$('#slots').children];
+  slots.forEach(s => s.classList.add('dark'));
+  await wait(250);
+  const order = [0,4,1,5,2,6,3,7];
+  for (const i of order) { const s = slots[i]; if (!s) continue; s.classList.remove('dark'); s.classList.add('lit'); if (!s.classList.contains('empty')) SFX.light(); await wait(110); }
+  slots.forEach(s => s.classList.remove('lit'));
+}
+
+// ---- Punctele zboară din slot în bancă ----
+async function flyPoints(fromEl, toEl, text){
+  const sr = stage.getBoundingClientRect(), sc = sr.width/1920;
+  const px = r => ({ x:(r.left + r.width/2 - sr.left)/sc, y:(r.top + r.height/2 - sr.top)/sc });
+  const a = px(fromEl.getBoundingClientRect()), b = px(toEl.getBoundingClientRect());
+  const f = document.createElement('div'); f.className='fly ynum'; f.textContent = text; f.style.fontSize='88px';
+  f.style.transition='all .55s cubic-bezier(.5,0,.3,1)';
+  f.style.left=a.x+'px'; f.style.top=a.y+'px'; stage.appendChild(f);
+  await wait(30); f.style.left=b.x+'px'; f.style.top=b.y+'px'; f.style.transform='translate(-50%,-50%) scale(.6)'; f.style.opacity='.3';
+  await wait(560); f.remove();
+}
+
+// ---- Banii rapizi ----
+let fmLastSec = null;
+function fmFmt(ms){ return Math.ceil(ms/1000); }
+function fmClock(){
+  if (engine && engine.state.phase==='fm' && engine.state.fm) {
+    const rem = engine.fmRemaining(), sec = fmFmt(rem), run = engine.state.fm.timer.running;
+    $('#fmTimer').textContent = sec;
+    $('#fmTimerBox').classList.toggle('run', run); $('#fmTimerBox').classList.toggle('low', run && sec <= 5);
+    if (run && sec !== fmLastSec && fmLastSec !== null) SFX.clock();
+    fmLastSec = run ? sec : null;
+  }
+  requestAnimationFrame(fmClock);
+}
+function renderFM(st, anim){
+  const on = (st.phase==='fmIntro' || st.phase==='fm') && st.fm;
+  $('#fmView').classList.toggle('on', !!on); if (!on) return;
+  const f = st.fm;
+  $('#fmTeam').textContent = st.teams[f.team].name;
+  const g = $('#fmGrid');
+  if (!g.children.length) {
+    g.innerHTML = '<div class="ph" id="fmP0"></div><div class="ph" id="fmP1"></div>' +
+      Array.from({length:5}, (_,i) => `<div class="fc" data-p="0" data-i="${i}" style="grid-column:1;grid-row:${i+2}"><div class="t"></div><div class="p"><span class="ynum"></span></div></div><div class="fc" data-p="1" data-i="${i}" style="grid-column:2;grid-row:${i+2}"><div class="t"></div><div class="p"><span class="ynum"></span></div></div>`).join('');
+  }
+  $('#fmP0').textContent = f.players[0]; $('#fmP1').textContent = f.players[1];
+  $('#fmP0').classList.toggle('cur', st.phase==='fm' && f.player===0 && f.stage!=='done');
+  $('#fmP1').classList.toggle('cur', st.phase==='fm' && f.player===1 && f.stage!=='done');
+  f.questions.forEach((q, i) => [0,1].forEach(p => {
+    const el = g.querySelector(`.fc[data-p="${p}"][data-i="${i}"]`), c = q.cells[p];
+    const covered = p===0 && f.player===1 && ['ready','run'].includes(f.stage);
+    const isAnim = anim && anim.p===p && anim.i===i;
+    el.className = 'fc' + (c.shown ? ' shown' : '') + (covered ? ' covered' : '') + (c.filled ? ' filled' : '') + (c.shown && !c.points ? ' zero' : '') + (isAnim ? ' anim' : '');
+    const tx = el.querySelector('.t');
+    tx.textContent = c.shown ? c.text : ''; el.querySelector('.p span').textContent = c.shown ? c.points : '';
+    if (c.shown) requestAnimationFrame(() => fitText(tx, 50));
+  }));
+  const tot = $('#fmTotal');
+  if (!(anim && anim.hold)) { tot.textContent = f.total; shown.fm = f.total; }
+  $('#fmTotalBox').classList.toggle('win', f.total >= f.target);
+  if (st.phase==='fm' && !engine) {} // (doar TV-ul are ceasul)
+  if (st.phase==='fmIntro') { $('#fmTimer').textContent = 20; }
+  const qEl = $('#fmQ'), cq = f.questions[f.cur];
+  if (st.phase==='fmIntro') qEl.innerHTML = `${FEUD.esc(f.players[0])} și ${FEUD.esc(f.players[1])} joacă pentru ${f.target} de puncte`;
+  else if (['ready','run'].includes(f.stage)) qEl.innerHTML = f.stage==='ready' && !f.running && f.cur===0 && !cq.cells[f.player].filled
+      ? `${FEUD.esc(f.players[f.player])}: ${f.player===0?20:25} de secunde pentru 5 întrebări`
+      : `<span><span class="n">${f.cur+1}/5</span>${FEUD.esc(cq.text||'')}</span>`;
+  else if (f.stage==='reveal') qEl.textContent = 'Să vedem ce au spus românii…';
+  else qEl.textContent = f.total >= f.target ? `${f.total} DE PUNCTE — AȚI CÂȘTIGAT!` : `${f.total} de puncte — mai trebuiau ${f.target - f.total}`;
+  requestAnimationFrame(() => { const inner = qEl.firstElementChild || qEl; fitText(qEl, 46); });
 }
 
 // ---- Animații ----
@@ -440,16 +631,51 @@ function stopConfetti(){ cancelAnimationFrame(confRAF); confRAF=null; const c=$(
 
 // ---- Coada de evenimente ----
 let queue = Promise.resolve();
-function onState(st, ev){ queue = queue.then(() => handle(st, ev)).catch(console.error); }
+let pending = 0;
+function onState(st, ev){
+  pending++;
+  queue = queue.then(() => { pending--; return pending >= 2 ? fastForward(st, ev) : handle(st, ev); }).catch(console.error);
+}
+// Dacă s-au adunat evenimente, sare peste animații ca TV-ul să nu rămână în urmă
+function fastForward(st, ev){
+  holdBank = null; holdScores = false; busyUntil = 0;
+  $('#banner').className=''; $('#xo').innerHTML=''; $('#fmGrid').innerHTML='';
+  [...$('#slots').children].forEach(x => x.classList.remove('dark','lit'));
+  if (ev && ev.type === 'sfx' && SFX[ev.name]) SFX[ev.name]();
+  render(st);
+}
 async function handle(st, ev){
   const type = ev && !ev.silent ? ev.type : null;
   if (ev && (ev.type==='award' || (ev.then && ev.then.type==='award'))) holdScores = true;
   const tm = t => st.teams[t].name;
   switch (type) {
-    case 'intro':
-      render(st); SFX.intro();
-      banner('RUNDA ' + (st.roundIdx+1), st.multiplier>1 ? FEUD.multLabel(st.multiplier) + ' ×' + st.multiplier : 'din ' + st.totalRounds, null, 2800);
-      return wait(1200);
+    case 'teamIntro': $('#over').classList.remove('on'); stopConfetti(); render(st); return playTeamIntro(st);
+    case 'intro': {
+      render(st); [...$('#slots').children].forEach(x => x.classList.add('dark')); SFX.intro();
+      const pd = st.podium || {};
+      banner('RUNDA ' + (st.roundIdx+1), (st.multiplier>1 ? FEUD.multLabel(st.multiplier) + ' ×' + st.multiplier : 'din ' + st.totalRounds) + (pd.A && pd.B ? ` · ${pd.A} vs ${pd.B}` : ''), null, 2600);
+      await wait(2700); return lightBoard();
+    }
+    case 'showQuestion': render(st); SFX.open(); return;
+    case 'sfx': if (SFX[ev.name]) SFX[ev.name](); return;
+    case 'fmIntro': render(st); SFX.fmIntro(); banner('BANII RAPIZI', st.teams[st.fm.team].name + ' · ținta: 200 de puncte', st.fm.team, 3000); return wait(1200);
+    case 'fmStart': case 'fmAnswered': case 'fmPass': case 'fmTimerStop': render(st); return;
+    case 'fmTimerStart': render(st); SFX.open(); return;
+    case 'fmDup': render(st); SFX.dup(); banner('REPETAT!', 'Alt răspuns, repede!', null, 1100); return;
+    case 'fmTimeUp': render(st); SFX.timeup(); banner('TIMPUL A EXPIRAT', '', null, 1600); return wait(600);
+    case 'fmRunDone': render(st); SFX.open(); return;
+    case 'fmPlayer2': render(st); SFX.steal(); banner('JUCĂTORUL 2', st.fm.players[1] + ' · 25 de secunde', st.fm.team, 2400); return wait(800);
+    case 'fmReveal': {
+      const prev = shown.fm || 0;
+      renderFM(st, { p: ev.player, i: ev.i, hold: true }); $('#fmTotal').textContent = prev;
+      await wait(750);
+      if (ev.points) SFX.ding(); else SFX.zero();
+      await wait(350);
+      countTo($('#fmTotal'), 'fm', st.fm.total, 700);
+      if (ev.reached) { await wait(700); SFX.fanfare(); banner('200!', 'Ați trecut de 200 de puncte!', st.fm.team, 2200); }
+      if (ev.then) { await wait(900); return chain(st, ev.then); }
+      return;
+    }
     case 'buzzOpen': render(st); SFX.open(); return;
     case 'buzz':
       render(st); SFX.buzz();
@@ -457,10 +683,15 @@ async function handle(st, ev){
       banner('BUZZ!', tm(ev.team) + ' răspund', ev.team, 1600); return wait(400);
     case 'reveal': {
       busyUntil = 0;
-      if (ev.then && ev.then.type==='award') holdBank = ev.then.amount;
-      render(st, [ev.idx]); if (!ev.late) SFX.ding(); else SFX.tick();
-      if (ev.late) return wait(250);
-      await wait(900); return chain(st, ev.then);
+      if (ev.late) { render(st, [ev.idx]); SFX.tick(); return wait(250); }
+      holdBank = shown.bank;                 // banca așteaptă să „aterizeze” punctele
+      render(st, [ev.idx]); SFX.ding();
+      await wait(700);
+      const slot = $('#slots').children[ev.idx];
+      if (slot) await flyPoints(slot.querySelector('.pts'), $('#bank'), ev.points);
+      holdBank = (ev.then && ev.then.type==='award') ? ev.then.amount : null;
+      renderCenter(st);
+      await wait(350); return chain(st, ev.then);
     }
     case 'revealMany':
       for (const i of ev.idxs) { renderBoard(st, [i]); SFX.ding(); await wait(450); }
@@ -472,7 +703,7 @@ async function handle(st, ev){
     }
     case 'faceoffWon': case 'control': case 'award': case 'steal': case 'gameOver':
       return chain(st, ev);
-    case 'undo': holdBank = null; holdScores = false; $('#banner').className=''; $('#xo').innerHTML=''; busyUntil = 0; render(st); return;
+    case 'undo': $('#fmGrid').innerHTML=''; holdBank = null; holdScores = false; $('#banner').className=''; $('#xo').innerHTML=''; busyUntil = 0; render(st); return;
     case 'lobby': holdScores = false; $('#over').classList.remove('on'); stopConfetti(); render(st); return;
     default: render(st);
   }
@@ -491,6 +722,12 @@ async function chain(st, ev){
     await transfer(ev.team, ev.amount); return;
   }
   if (ev.type==='gameOver') { render(st); showOver(st, true); return; }
+  if (ev.type==='fmResult') {
+    render(st);
+    if (ev.win) { SFX.fanfare(); startConfetti(); banner('AȚI CÂȘTIGAT!', ev.total + ' de puncte la Banii rapizi', st.fm.team, 4000); }
+    else { SFX.aww(); banner(ev.total + ' PUNCTE', 'Aproape! Mai trebuiau ' + (200 - ev.total), st.fm.team, 3500); }
+    return;
+  }
   render(st);
 }
 
